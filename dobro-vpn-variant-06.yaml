@@ -3,8 +3,8 @@
 # nodes in this variant: 🌎 Универсальный №3
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-11-28T21:23:52Z
-# proxies: 94 | groups: 3 | rules: 196 | dns policy: 0
+# updated: 2026-11-29T02:02:16Z
+# proxies: 92 | groups: 3 | rules: 196 | dns policy: 0
 
 port: 7890
 socks-port: 7891
@@ -81,7 +81,7 @@ proxies:
   reality-opts:
     public-key: odLpX_cLGNemTANQ0e2OA7xzrb25zmGVD82a4aiL1UY
     short-id: cadd3ac9087bd465
-- name: "🇮🇱 Израиль"
+- name: "🇮🇱 Израиль ⚡"
   type: vless
   server: 170.168.12.48
   port: 8443
@@ -137,7 +137,7 @@ proxies:
   reality-opts:
     public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
     short-id: 5dd3d27dd57958b2
-- name: "🇺🇸 США #3"
+- name: "🇺🇸 США #3 ⚡"
   type: vless
   server: 152.234.163.21
   port: 47262
@@ -193,7 +193,7 @@ proxies:
   reality-opts:
     public-key: Byx9FxICwfLXVLQEK7nq4FAPmbHcotEQ__3UC_nZaV8
     short-id: 6adca5b7d63c8c95
-- name: "🇧🇬 Болгария #2"
+- name: "🇧🇬 Болгария #2 ⚡"
   type: vless
   server: 170.168.43.54
   port: 8443
@@ -263,7 +263,7 @@ proxies:
   reality-opts:
     public-key: QkknHpKzKW3L_ZMeW0llPWkZsXDj1OCAUw2NBvaK4Ro
     short-id: 682475a4c5c3ffc5
-- name: "🇮🇹 Италия #3"
+- name: "🇮🇹 Италия #3 ⚡"
   type: vless
   server: 179.255.190.45
   port: 50175
@@ -319,20 +319,6 @@ proxies:
   reality-opts:
     public-key: euxdU384x5_UddyM6UE4RpVRsl9Z2xFhQ-mE1ydzhnQ
     short-id: cc838404c247aa9a
-- name: "★ 🇪🇪 Эстония #6"
-  type: vless
-  server: 132.243.67.88
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: tll6.velravio.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 5EEJVsaboS0K6mFkGZOQc_oajrf3jDMd998rA2bXIEk
-    short-id: bb14db47c7fe43a2
 - name: "🇨🇦 Канада #3 ⚡"
   type: vless
   server: 179.255.184.76
@@ -403,7 +389,7 @@ proxies:
   reality-opts:
     public-key: YobVC2cTJKBxtWuU_PyZhPhWY_XeFivon5lnaGGr0EM
     short-id: 0ceb98d3df06da11
-- name: "🇳🇱 Нидерланды #21"
+- name: "🇳🇱 Нидерланды #21 ⚡"
   type: vless
   server: 2.27.106.89
   port: 43732
@@ -473,7 +459,7 @@ proxies:
   reality-opts:
     public-key: NGDCTIEMyA3Rst1SCpR46MhRV1bhmjW6MaMfdSFYS08
     short-id: e32dccf378691ace
-- name: "🇳🇱 Нидерланды #22"
+- name: "🇳🇱 Нидерланды #22 ⚡"
   type: vless
   server: 130.78.30.234
   port: 44826
@@ -487,7 +473,7 @@ proxies:
   reality-opts:
     public-key: 5H7GYN6pH1liljAdy0UI9ZvjTWbCqjq-nPS_llGRiDg
     short-id: bfd6bd609aa8d333
-- name: "🇳🇱 Нидерланды #19"
+- name: "🇳🇱 Нидерланды #19 ⚡"
   type: vless
   server: 2.27.106.87
   port: 52940
@@ -585,7 +571,7 @@ proxies:
   reality-opts:
     public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
     short-id: dcb80b2936e64257
-- name: "🇵🇱 Польша #16"
+- name: "🇵🇱 Польша #16 ⚡"
   type: vless
   server: 31.59.190.166
   port: 55226
@@ -655,20 +641,6 @@ proxies:
   reality-opts:
     public-key: igkzGYzFKrgRIIiw66EugpUV2VB9nsFeuF2KS_vB1Bs
     short-id: 94273a04b20438ea
-- name: "🇵🇱 Польша #7 ⚡"
-  type: vless
-  server: 31.77.113.235
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: mx-2b3639.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 4-ND0iNygD3LS417b2qTqJLo-sNfMLVg_U14zqZBwns
-    short-id: 4e14a545d2b5bfef
 - name: "★ 🇵🇱 Польша #8"
   type: vless
   server: 201.58.139.98
@@ -767,7 +739,7 @@ proxies:
   reality-opts:
     public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
     short-id: 5dd3d27dd57958b2
-- name: "🇫🇮 Финляндия #9"
+- name: "🇫🇮 Финляндия #9 ⚡"
   type: vless
   server: 109.120.151.245
   port: 8443
@@ -851,7 +823,7 @@ proxies:
   reality-opts:
     public-key: KcNb3jKM6j8HXm4lbM81J6igsQXFAducRG_wZBpZZxc
     short-id: ec856e6505282c7c
-- name: "🇫🇮 Финляндия #24 ⚡"
+- name: "🇫🇮 Финляндия #24"
   type: vless
   server: 170.168.4.57
   port: 43766
@@ -935,7 +907,7 @@ proxies:
   reality-opts:
     public-key: fpOHSPDTYhZ2w3l8XqXO9KQ2oe8q8Vd5Z9lCddhKvEE
     short-id: fc20796143ec327c
-- name: "🇩🇪 Германия #22"
+- name: "🇩🇪 Германия #22 ⚡"
   type: vless
   server: 217.60.179.138
   port: 54334
@@ -991,7 +963,7 @@ proxies:
   reality-opts:
     public-key: gLhyT_7o_AUvFl33hVKMVanTrvMldDrTOpscDVJZ0Hc
     short-id: 3857e51299bdac3a
-- name: "🇳🇱 Нидерланды #20"
+- name: "🇳🇱 Нидерланды #20 ⚡"
   type: vless
   server: 2.27.106.85
   port: 57098
@@ -1005,7 +977,7 @@ proxies:
   reality-opts:
     public-key: 2WvwR3CdvkS1RDtbG6L6glh70n5ahdqvemJRVrzTbEc
     short-id: be95d22232a7f95c
-- name: "🇳🇱 Нидерланды #22 ^~2~^"
+- name: "🇳🇱 Нидерланды #22 ⚡ ^~2~^"
   type: vless
   server: 2.27.106.86
   port: 57168
@@ -1267,7 +1239,7 @@ proxy-groups:
   lazy: true
   proxies:
   - "🇧🇬 Болгария #1 ⚡"
-  - "🇧🇬 Болгария #2"
+  - "🇧🇬 Болгария #2 ⚡"
   - "🇨🇦 Канада #2 ⚡"
   - "🇨🇦 Канада #1 ⚡"
   - "🇨🇦 Канада #3 ⚡"
@@ -1287,13 +1259,12 @@ proxy-groups:
   - "uni-fr3ip"
   - "uni-fr8"
   - "🤖 Нейросети 🇬🇧 Британия"
-  - "🇮🇱 Израиль"
+  - "🇮🇱 Израиль ⚡"
   - "🇮🇹 Италия #2 ⚡"
   - "uni-nl10"
   - "🇳🇱 Нидерланды #2 ⚡"
   - "uni-nl5"
   - "★ 🇩🇪 Германия #14 ⚡"
-  - "★ 🇪🇪 Эстония #6"
   - "★ 🇪🇪 Эстония #7 ⚡"
   - "★ 🤖 Нейросети 🇫🇮 Финляндия"
   - "★ 🇫🇮 Финляндия #17"
@@ -1307,36 +1278,35 @@ proxy-groups:
   - "🇫🇮 Финляндия #14 ⚡"
   - "🇪🇺 Европа [АВТОВЫБОР ⭐]"
   - "🇭🇰 Гонконг #2"
-  - "🇫🇮 Финляндия #9"
+  - "🇫🇮 Финляндия #9 ⚡"
   - "🇫🇮 Финляндия #10 ⚡"
-  - "🇵🇱 Польша #7 ⚡"
   - "★ 🇯🇵 Япония ⚡"
   - "🇵🇱 Польша #15 ⚡"
-  - "🇵🇱 Польша #16"
+  - "🇵🇱 Польша #16 ⚡"
   - "🇵🇱 Польша #17"
-  - "🇳🇱 Нидерланды #19"
-  - "🇳🇱 Нидерланды #20"
-  - "🇳🇱 Нидерланды #21"
-  - "🇳🇱 Нидерланды #22 ^~2~^"
+  - "🇳🇱 Нидерланды #19 ⚡"
+  - "🇳🇱 Нидерланды #20 ⚡"
+  - "🇳🇱 Нидерланды #21 ⚡"
+  - "🇳🇱 Нидерланды #22 ⚡ ^~2~^"
   - "🇫🇷 Франция #9 ⚡"
   - "🇫🇷 Франция #10 ⚡"
   - "🇪🇪 Эстония #15 ⚡"
-  - "🇩🇪 Германия #22"
+  - "🇩🇪 Германия #22 ⚡"
   - "🇵🇱 Польша #18 ⚡"
-  - "🇳🇱 Нидерланды #22"
+  - "🇳🇱 Нидерланды #22 ⚡"
   - "🇫🇮 Финляндия #23"
-  - "🇫🇮 Финляндия #24 ⚡"
+  - "🇫🇮 Финляндия #24"
   - "🇭🇰 Гонконг #5"
   - "🇩🇪 Германия #23 ⚡"
   - "🇩🇪 Германия #24 ⚡"
-  - "🇺🇸 США #3"
+  - "🇺🇸 США #3 ⚡"
   - "🇨🇭 Швейцария #1 ⚡"
   - "🇳🇱 Нидерланды #23 ⚡"
   - "★ 🇩🇪 Германия #27 ⚡"
   - "★ 🇩🇪 Германия #25 ⚡"
   - "★ 🇳🇱 Нидерланды #24 ⚡"
   - "★ 🇵🇱 Польша #19 ⚡"
-  - "🇮🇹 Италия #3"
+  - "🇮🇹 Италия #3 ⚡"
   - "★ 🇬🇧 Британия #6"
   - "★ 🇳🇱 Нидерланды #25 ⚡"
   - "🇪🇪 Эстония #16 ⚡"
@@ -1361,7 +1331,7 @@ proxy-groups:
   lazy: true
   proxies:
   - "🇧🇬 Болгария #1 ⚡"
-  - "🇧🇬 Болгария #2"
+  - "🇧🇬 Болгария #2 ⚡"
   - "🇨🇦 Канада #2 ⚡"
   - "🇨🇦 Канада #1 ⚡"
   - "🇨🇦 Канада #3 ⚡"
@@ -1381,13 +1351,12 @@ proxy-groups:
   - "uni-fr3ip"
   - "uni-fr8"
   - "🤖 Нейросети 🇬🇧 Британия"
-  - "🇮🇱 Израиль"
+  - "🇮🇱 Израиль ⚡"
   - "🇮🇹 Италия #2 ⚡"
   - "uni-nl10"
   - "🇳🇱 Нидерланды #2 ⚡"
   - "uni-nl5"
   - "★ 🇩🇪 Германия #14 ⚡"
-  - "★ 🇪🇪 Эстония #6"
   - "★ 🇪🇪 Эстония #7 ⚡"
   - "★ 🤖 Нейросети 🇫🇮 Финляндия"
   - "★ 🇫🇮 Финляндия #17"
@@ -1401,36 +1370,35 @@ proxy-groups:
   - "🇫🇮 Финляндия #14 ⚡"
   - "🇪🇺 Европа [АВТОВЫБОР ⭐]"
   - "🇭🇰 Гонконг #2"
-  - "🇫🇮 Финляндия #9"
+  - "🇫🇮 Финляндия #9 ⚡"
   - "🇫🇮 Финляндия #10 ⚡"
-  - "🇵🇱 Польша #7 ⚡"
   - "★ 🇯🇵 Япония ⚡"
   - "🇵🇱 Польша #15 ⚡"
-  - "🇵🇱 Польша #16"
+  - "🇵🇱 Польша #16 ⚡"
   - "🇵🇱 Польша #17"
-  - "🇳🇱 Нидерланды #19"
-  - "🇳🇱 Нидерланды #20"
-  - "🇳🇱 Нидерланды #21"
-  - "🇳🇱 Нидерланды #22 ^~2~^"
+  - "🇳🇱 Нидерланды #19 ⚡"
+  - "🇳🇱 Нидерланды #20 ⚡"
+  - "🇳🇱 Нидерланды #21 ⚡"
+  - "🇳🇱 Нидерланды #22 ⚡ ^~2~^"
   - "🇫🇷 Франция #9 ⚡"
   - "🇫🇷 Франция #10 ⚡"
   - "🇪🇪 Эстония #15 ⚡"
-  - "🇩🇪 Германия #22"
+  - "🇩🇪 Германия #22 ⚡"
   - "🇵🇱 Польша #18 ⚡"
-  - "🇳🇱 Нидерланды #22"
+  - "🇳🇱 Нидерланды #22 ⚡"
   - "🇫🇮 Финляндия #23"
-  - "🇫🇮 Финляндия #24 ⚡"
+  - "🇫🇮 Финляндия #24"
   - "🇭🇰 Гонконг #5"
   - "🇩🇪 Германия #23 ⚡"
   - "🇩🇪 Германия #24 ⚡"
-  - "🇺🇸 США #3"
+  - "🇺🇸 США #3 ⚡"
   - "🇨🇭 Швейцария #1 ⚡"
   - "🇳🇱 Нидерланды #23 ⚡"
   - "★ 🇩🇪 Германия #27 ⚡"
   - "★ 🇩🇪 Германия #25 ⚡"
   - "★ 🇳🇱 Нидерланды #24 ⚡"
   - "★ 🇵🇱 Польша #19 ⚡"
-  - "🇮🇹 Италия #3"
+  - "🇮🇹 Италия #3 ⚡"
   - "★ 🇬🇧 Британия #6"
   - "★ 🇳🇱 Нидерланды #25 ⚡"
   - "🇪🇪 Эстония #16 ⚡"

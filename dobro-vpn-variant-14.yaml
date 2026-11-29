@@ -3,8 +3,8 @@
 # nodes in this variant: 🇵🇱 Польша [АВТОВЫБОР ⭐]
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-11-28T21:23:52Z
-# proxies: 25 | groups: 3 | rules: 182 | dns policy: 0
+# updated: 2026-11-29T02:02:16Z
+# proxies: 24 | groups: 3 | rules: 182 | dns policy: 0
 
 port: 7890
 socks-port: 7891
@@ -67,7 +67,7 @@ proxies:
   reality-opts:
     public-key: 7CoUJmcf0p9g3zBA51YqBVHz5rCHiwAKEBDkhHlEhlY
     short-id: c3e05cb047b55d62
-- name: "🇵🇱 Польша #16"
+- name: "🇵🇱 Польша #16 ⚡"
   type: vless
   server: 31.59.190.166
   port: 55226
@@ -137,20 +137,6 @@ proxies:
   reality-opts:
     public-key: igkzGYzFKrgRIIiw66EugpUV2VB9nsFeuF2KS_vB1Bs
     short-id: 94273a04b20438ea
-- name: "🇵🇱 Польша #7 ⚡"
-  type: vless
-  server: 31.77.113.235
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: mx-2b3639.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 4-ND0iNygD3LS417b2qTqJLo-sNfMLVg_U14zqZBwns
-    short-id: 4e14a545d2b5bfef
 - name: "★ 🇵🇱 Польша #8"
   type: vless
   server: 201.58.139.98
@@ -303,12 +289,11 @@ proxy-groups:
   - "🇵🇱 Польша #21 ⚡"
   - "🇵🇱 Польша #15 ⚡"
   - "🇵🇱 Польша #1 ⚡"
-  - "🇵🇱 Польша #16"
+  - "🇵🇱 Польша #16 ⚡"
   - "🇵🇱 Польша #17"
   - "🇵🇱 Польша #18 ⚡"
   - "🇵🇱 Польша #19 ⚡"
   - "★ 🇵🇱 Польша #19 ⚡"
-  - "🇵🇱 Польша #7 ⚡"
   - "★ 🇵🇱 Польша #8"
   - "★ 🇵🇱 Польша #9 ⚡"
   - "★ 🇵🇱 Польша #10"
@@ -328,12 +313,11 @@ proxy-groups:
   - "🇵🇱 Польша #21 ⚡"
   - "🇵🇱 Польша #15 ⚡"
   - "🇵🇱 Польша #1 ⚡"
-  - "🇵🇱 Польша #16"
+  - "🇵🇱 Польша #16 ⚡"
   - "🇵🇱 Польша #17"
   - "🇵🇱 Польша #18 ⚡"
   - "🇵🇱 Польша #19 ⚡"
   - "★ 🇵🇱 Польша #19 ⚡"
-  - "🇵🇱 Польша #7 ⚡"
   - "★ 🇵🇱 Польша #8"
   - "★ 🇵🇱 Польша #9 ⚡"
   - "★ 🇵🇱 Польша #10"
