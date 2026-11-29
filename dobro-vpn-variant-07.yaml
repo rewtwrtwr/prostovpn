@@ -3,7 +3,7 @@
 # nodes in this variant: 🌎 Универсальный №4
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-11-29T11:51:18Z
+# updated: 2026-11-29T13:49:11Z
 # proxies: 159 | groups: 4 | rules: 196 | dns policy: 0
 
 port: 7890
@@ -53,6 +53,20 @@ proxies:
   reality-opts:
     public-key: ItEAtyB5d6FqBDHheffz1uIVzSmqDxGJw9c5iqunKh4
     short-id: 7e572921494d6745
+- name: "★ 🤖 Нейросети 🇫🇮 Финляндия"
+  type: vless
+  server: 191.217.252.164
+  port: 443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: mx-fip1.vless.site
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: voOZAVZUOnja8sGdgOx3w_N9rVSP0D1F2Hqv2M3OQ38
+    short-id: 5aa7f7a3d12111b9
 - name: "🇪🇸 Испания ⚡"
   type: vless
   server: 179.255.189.65
@@ -67,7 +81,7 @@ proxies:
   reality-opts:
     public-key: odLpX_cLGNemTANQ0e2OA7xzrb25zmGVD82a4aiL1UY
     short-id: cadd3ac9087bd465
-- name: "🇮🇱 Израиль"
+- name: "🇮🇱 Израиль ⚡"
   type: vless
   server: 170.168.12.48
   port: 8443
@@ -249,7 +263,7 @@ proxies:
   reality-opts:
     public-key: QkknHpKzKW3L_ZMeW0llPWkZsXDj1OCAUw2NBvaK4Ro
     short-id: 682475a4c5c3ffc5
-- name: "🇮🇹 Италия #3"
+- name: "🇮🇹 Италия #3 ⚡"
   type: vless
   server: 179.255.190.45
   port: 50175
@@ -781,20 +795,6 @@ proxies:
   reality-opts:
     public-key: lTVGbgkf7mx8FJM5chgtWk3KGOUde7VexmepZU7Hc28
     short-id: 910067ad36fd15c9
-- name: "★ 🇫🇮 Финляндия #16"
-  type: vless
-  server: 191.217.252.164
-  port: 443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: mx-fip1.vless.site
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: voOZAVZUOnja8sGdgOx3w_N9rVSP0D1F2Hqv2M3OQ38
-    short-id: 5aa7f7a3d12111b9
 - name: "★ 🇫🇮 Финляндия #17"
   type: vless
   server: 176.125.254.190
@@ -2343,14 +2343,14 @@ proxy-groups:
   - "uni-fr3ip"
   - "uni-fr8"
   - "🤖 Нейросети 🇬🇧 Британия"
-  - "🇮🇱 Израиль"
+  - "🇮🇱 Израиль ⚡"
   - "🇮🇹 Италия #2 ⚡"
   - "uni-nl10"
   - "🇳🇱 Нидерланды #2 ⚡"
   - "uni-nl5"
   - "★ 🇩🇪 Германия #14 ⚡"
   - "★ 🇪🇪 Эстония #7 ⚡"
-  - "★ 🇫🇮 Финляндия #16"
+  - "★ 🤖 Нейросети 🇫🇮 Финляндия"
   - "★ 🇫🇮 Финляндия #17"
   - "★ 🇫🇮 Финляндия #15"
   - "uni-pl2"
@@ -2390,7 +2390,7 @@ proxy-groups:
   - "★ 🇩🇪 Германия #25 ⚡"
   - "★ 🇳🇱 Нидерланды #24 ⚡"
   - "★ 🇵🇱 Польша #19 ⚡"
-  - "🇮🇹 Италия #3"
+  - "🇮🇹 Италия #3 ⚡"
   - "★ 🇬🇧 Британия #6"
   - "★ 🇳🇱 Нидерланды #25 ⚡"
   - "🇪🇪 Эстония #16 ⚡"
