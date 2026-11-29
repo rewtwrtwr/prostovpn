@@ -3,7 +3,7 @@
 # nodes in this variant: 🇩🇪 Германия [АВТОВЫБОР ⭐]
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-11-29T02:02:16Z
+# updated: 2026-11-29T11:51:18Z
 # proxies: 24 | groups: 3 | rules: 182 | dns policy: 0
 
 port: 7890
@@ -123,7 +123,7 @@ proxies:
   reality-opts:
     public-key: fpOHSPDTYhZ2w3l8XqXO9KQ2oe8q8Vd5Z9lCddhKvEE
     short-id: fc20796143ec327c
-- name: "🇩🇪 Германия #22 ⚡"
+- name: "🇩🇪 Германия #22"
   type: vless
   server: 217.60.179.138
   port: 54334
@@ -293,7 +293,7 @@ proxy-groups:
   - "🇩🇪 Германия #24 ⚡"
   - "🇩🇪 Германия #1"
   - "🇩🇪 Германия #4 ⚡"
-  - "🇩🇪 Германия #22 ⚡"
+  - "🇩🇪 Германия #22"
   - "★ 🇩🇪 Германия #25 ⚡"
   - "★ 🇩🇪 Германия #27 ⚡"
   - "★ 🇩🇪 Германия #14 ⚡"
@@ -317,7 +317,7 @@ proxy-groups:
   - "🇩🇪 Германия #24 ⚡"
   - "🇩🇪 Германия #1"
   - "🇩🇪 Германия #4 ⚡"
-  - "🇩🇪 Германия #22 ⚡"
+  - "🇩🇪 Германия #22"
   - "★ 🇩🇪 Германия #25 ⚡"
   - "★ 🇩🇪 Германия #27 ⚡"
   - "★ 🇩🇪 Германия #14 ⚡"

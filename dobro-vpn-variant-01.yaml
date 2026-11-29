@@ -3,8 +3,8 @@
 # nodes in this variant: ★ 🇦🇪 ОАЭ ⚡, ★ 🇦🇷 Аргентина ⚡, ★ 🇦🇺 Австралия ⚡, ★ 🇧🇷 Бразилия ⚡, ★ 🇧🇾 Беларусь ⚡, ★ 🇨🇦 Канада #5 ⚡, ★ 🇨🇭 Швейцария #2 ⚡, ★ 🇨🇿 Чехия ⚡ ...
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-11-29T02:02:16Z
-# proxies: 85 | groups: 3 | rules: 295 | dns policy: 7
+# updated: 2026-11-29T11:51:18Z
+# proxies: 84 | groups: 3 | rules: 295 | dns policy: 7
 
 port: 7890
 socks-port: 7891
@@ -460,7 +460,7 @@ proxies:
   reality-opts:
     public-key: QkknHpKzKW3L_ZMeW0llPWkZsXDj1OCAUw2NBvaK4Ro
     short-id: 682475a4c5c3ffc5
-- name: "🇮🇹 Италия #3 ⚡"
+- name: "🇮🇹 Италия #3"
   type: vless
   server: 179.255.190.45
   port: 50175
@@ -628,21 +628,7 @@ proxies:
   reality-opts:
     public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
     short-id: dcb80b2936e64257
-- name: "🇳🇱 Нидерланды #2 ⚡"
-  type: vless
-  server: 179.254.111.108
-  port: 443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: r-nl3.vless.site
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: NGDCTIEMyA3Rst1SCpR46MhRV1bhmjW6MaMfdSFYS08
-    short-id: e32dccf378691ace
-- name: "🇳🇱 Нидерланды #22 ⚡"
+- name: "🇳🇱 Нидерланды #22"
   type: vless
   server: 130.78.30.234
   port: 44826
@@ -740,7 +726,7 @@ proxies:
   reality-opts:
     public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
     short-id: dcb80b2936e64257
-- name: "🇵🇱 Польша #16 ⚡"
+- name: "🇵🇱 Польша #16"
   type: vless
   server: 31.59.190.166
   port: 55226
@@ -978,7 +964,7 @@ proxies:
   reality-opts:
     public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
     short-id: dcb80b2936e64257
-- name: "🇩🇪 Германия #22 ⚡"
+- name: "🇩🇪 Германия #22"
   type: vless
   server: 217.60.179.138
   port: 54334
@@ -1048,7 +1034,7 @@ proxies:
   reality-opts:
     public-key: 2WvwR3CdvkS1RDtbG6L6glh70n5ahdqvemJRVrzTbEc
     short-id: be95d22232a7f95c
-- name: "🇳🇱 Нидерланды #22 ⚡ ^~2~^"
+- name: "🇳🇱 Нидерланды #22 ^~2~^"
   type: vless
   server: 2.27.106.86
   port: 57168
@@ -1157,7 +1143,6 @@ proxy-groups:
   proxies:
   - "★ 🇨🇿 Чехия ⚡"
   - "🇧🇬 Болгария #1 ⚡"
-  - "🇳🇱 Нидерланды #2 ⚡"
   - "🇨🇦 Канада #2 ⚡"
   - "★ 🇷🇴 Румыния ⚡"
   - "★ 🇹🇷 Турция ⚡"
@@ -1187,7 +1172,7 @@ proxy-groups:
   - "★ 🇬🇧 Британия #7 ⚡"
   - "🇫🇷 Франция #9 ⚡"
   - "🇫🇷 Франция #10 ⚡"
-  - "🇮🇹 Италия #3 ⚡"
+  - "🇮🇹 Италия #3"
   - "★ 🇮🇹 Италия #4 ⚡"
   - "★ 🇨🇦 Канада #5 ⚡"
   - "★ 🇫🇷 Франция #11 ⚡"
@@ -1198,14 +1183,14 @@ proxy-groups:
   - "🇪🇪 Эстония #16 ⚡"
   - "🇪🇪 Эстония #17 ⚡"
   - "★ 🇪🇪 Эстония #16 ⚡"
-  - "🇳🇱 Нидерланды #22 ⚡"
+  - "🇳🇱 Нидерланды #22"
   - "🇳🇱 Нидерланды #19 ⚡"
   - "🇵🇱 Польша #21 ⚡"
   - "🇵🇱 Польша #15 ⚡"
   - "🇳🇱 Нидерланды #23 ⚡"
   - "★ 🇳🇱 Нидерланды #24 ⚡"
   - "★ 🇳🇱 Нидерланды #25 ⚡"
-  - "🇵🇱 Польша #16 ⚡"
+  - "🇵🇱 Польша #16"
   - "🇵🇱 Польша #17"
   - "🇵🇱 Польша #18 ⚡"
   - "🇵🇱 Польша #19 ⚡"
@@ -1222,12 +1207,12 @@ proxy-groups:
   - "🇩🇪 Германия #24 ⚡"
   - "🇫🇮 Финляндия #26 ⚡"
   - "★ 🇫🇮 Финляндия #26 ⚡"
-  - "🇩🇪 Германия #22 ⚡"
+  - "🇩🇪 Германия #22"
   - "★ 🇩🇪 Германия #25 ⚡"
   - "★ 🇩🇪 Германия #27 ⚡"
   - "★ 🇩🇪 Германия #29 ⚡"
   - "🇳🇱 Нидерланды #20 ⚡"
-  - "🇳🇱 Нидерланды #22 ⚡ ^~2~^"
+  - "🇳🇱 Нидерланды #22 ^~2~^"
 - name: "SELECT"
   type: select
   proxies:
@@ -1241,7 +1226,6 @@ proxy-groups:
   lazy: true
   proxies:
   - "🇧🇬 Болгария #1 ⚡"
-  - "🇳🇱 Нидерланды #2 ⚡"
   - "🇨🇦 Канада #2 ⚡"
   - "★ 🇦🇺 Австралия ⚡"
 
