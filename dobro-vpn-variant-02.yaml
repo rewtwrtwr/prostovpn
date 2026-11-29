@@ -3,8 +3,8 @@
 # nodes in this variant: ★ 🇩🇪 Германия #14 ⚡, ★ 🇪🇪 Эстония #7 ⚡, ★ 🇫🇮 Финляндия #15, ★ 🇫🇮 Финляндия #16, ★ 🇫🇮 Финляндия #17, ★ 🇫🇮 Финляндия #19 ⚡, ★ 🇯🇵 Япония ⚡, ★ 🇳🇱 Нидерланды #9 ...
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-11-29T13:49:11Z
-# proxies: 58 | groups: 3 | rules: 268 | dns policy: 0
+# updated: 2026-11-29T20:27:25Z
+# proxies: 59 | groups: 3 | rules: 268 | dns policy: 0
 
 port: 7890
 socks-port: 7891
@@ -95,6 +95,20 @@ proxies:
   reality-opts:
     public-key: cD5o2nmPHb4HeIDQRMKEys6jQFlG8mWtqYwfkBnrRXY
     short-id: 73b702c0aefdb2f3
+- name: "★ 🇦🇺 Австралия ⚡"
+  type: vless
+  server: cdn-au.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-001c-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-au.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
 - name: "🇪🇸 Испания ⚡"
   type: vless
   server: 179.255.189.65
@@ -823,6 +837,7 @@ proxy-groups:
   - "🇧🇬 Болгария #1 ⚡"
   - "🇳🇱 Нидерланды #2 ⚡"
   - "🇨🇦 Канада #2 ⚡"
+  - "★ 🇦🇺 Австралия ⚡"
 
 rules:
 - DOMAIN-SUFFIX,azmov.ru,SELECT

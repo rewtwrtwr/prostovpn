@@ -3,8 +3,8 @@
 # nodes in this variant: 🌎 Универсальный №1
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-11-29T13:49:11Z
-# proxies: 160 | groups: 9 | rules: 362 | dns policy: 0
+# updated: 2026-11-29T20:27:25Z
+# proxies: 159 | groups: 9 | rules: 362 | dns policy: 0
 
 port: 7890
 socks-port: 7891
@@ -67,6 +67,20 @@ proxies:
   reality-opts:
     public-key: voOZAVZUOnja8sGdgOx3w_N9rVSP0D1F2Hqv2M3OQ38
     short-id: 5aa7f7a3d12111b9
+- name: "★ 🇦🇺 Австралия ⚡"
+  type: vless
+  server: cdn-au.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-001c-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-au.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
 - name: "🇪🇸 Испания ⚡"
   type: vless
   server: 179.255.189.65
@@ -389,7 +403,7 @@ proxies:
   reality-opts:
     public-key: YobVC2cTJKBxtWuU_PyZhPhWY_XeFivon5lnaGGr0EM
     short-id: 0ceb98d3df06da11
-- name: "🇳🇱 Нидерланды #21 ⚡"
+- name: "🇳🇱 Нидерланды #21"
   type: vless
   server: 2.27.106.89
   port: 43732
@@ -403,7 +417,7 @@ proxies:
   reality-opts:
     public-key: u67Uzkec73ucHBgOOFjj6z3dACU69x1YbuF8bV1Xfhw
     short-id: 4b00e532b27cf89d
-- name: "🇪🇪 Эстония #15 ⚡"
+- name: "🇪🇪 Эстония #15"
   type: vless
   server: 217.60.182.113
   port: 45972
@@ -473,7 +487,7 @@ proxies:
   reality-opts:
     public-key: 5H7GYN6pH1liljAdy0UI9ZvjTWbCqjq-nPS_llGRiDg
     short-id: bfd6bd609aa8d333
-- name: "🇳🇱 Нидерланды #19 ⚡"
+- name: "🇳🇱 Нидерланды #19"
   type: vless
   server: 2.27.106.87
   port: 52940
@@ -599,7 +613,7 @@ proxies:
   reality-opts:
     public-key: VtXHC4U9Zn0HG8iapP__tE3Y_LuXiVEiFv-J-7SYZ30
     short-id: 04b1b73ba147d939
-- name: "🇵🇱 Польша #18 ⚡"
+- name: "🇵🇱 Польша #18"
   type: vless
   server: 130.78.31.150
   port: 49672
@@ -613,20 +627,6 @@ proxies:
   reality-opts:
     public-key: JC9E9xTViNmlsMtF_u4CJyCXbzxwyAkECgSEq-n4Eg0
     short-id: c4dfb48f4488682a
-- name: "🇵🇱 Польша #19 ⚡"
-  type: vless
-  server: 31.77.247.11
-  port: 58383
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: chmura.velunio.pl
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: WZTTNKvzoqVU8FBl8r8_Fn0uWNKTJQz_uqpBY2NlkCk
-    short-id: 6432a9392e4d01b7
 - name: "★ 🇵🇱 Польша #19 ⚡"
   type: vless
   server: 92.62.251.224
@@ -935,7 +935,7 @@ proxies:
   reality-opts:
     public-key: 51XmrDfwxR68TPOkDcUOpxQ42ord67iCx0lQMbXlNEA
     short-id: 1e743c114eaf0646
-- name: "★ 🇩🇪 Германия #25 ⚡"
+- name: "★ 🇩🇪 Германия #25"
   type: vless
   server: 195.10.227.209
   port: 43612
@@ -977,7 +977,7 @@ proxies:
   reality-opts:
     public-key: gLhyT_7o_AUvFl33hVKMVanTrvMldDrTOpscDVJZ0Hc
     short-id: 3857e51299bdac3a
-- name: "🇳🇱 Нидерланды #20 ⚡"
+- name: "🇳🇱 Нидерланды #20"
   type: vless
   server: 2.27.106.85
   port: 57098
@@ -2043,21 +2043,6 @@ proxies:
     short-id: e3cea8232c906a32
   grpc-opts:
     grpc-service-name: "iosgrpc"
-- name: "n1-pl15"
-  type: vless
-  server: 31.77.247.11
-  port: 45653
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: grpc
-  tls: true
-  servername: konto.velunio.pl
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: WZTTNKvzoqVU8FBl8r8_Fn0uWNKTJQz_uqpBY2NlkCk
-    short-id: 6432a9392e4d01b7
-  grpc-opts:
-    grpc-service-name: "iosgrpc"
 - name: "n1-uslg1"
   type: vless
   server: 152.234.250.233
@@ -2302,15 +2287,15 @@ proxy-groups:
   - "🇵🇱 Польша #15 ⚡"
   - "🇵🇱 Польша #16"
   - "🇵🇱 Польша #17"
-  - "🇳🇱 Нидерланды #19 ⚡"
-  - "🇳🇱 Нидерланды #20 ⚡"
-  - "🇳🇱 Нидерланды #21 ⚡"
+  - "🇳🇱 Нидерланды #19"
+  - "🇳🇱 Нидерланды #20"
+  - "🇳🇱 Нидерланды #21"
   - "🇳🇱 Нидерланды #22 ^~2~^"
   - "🇫🇷 Франция #9 ⚡"
   - "🇫🇷 Франция #10 ⚡"
-  - "🇪🇪 Эстония #15 ⚡"
+  - "🇪🇪 Эстония #15"
   - "🇩🇪 Германия #22"
-  - "🇵🇱 Польша #18 ⚡"
+  - "🇵🇱 Польша #18"
   - "🇳🇱 Нидерланды #22"
   - "🇫🇮 Финляндия #23"
   - "🇫🇮 Финляндия #24"
@@ -2321,7 +2306,7 @@ proxy-groups:
   - "🇨🇭 Швейцария #1 ⚡"
   - "🇳🇱 Нидерланды #23 ⚡"
   - "★ 🇩🇪 Германия #27 ⚡"
-  - "★ 🇩🇪 Германия #25 ⚡"
+  - "★ 🇩🇪 Германия #25"
   - "★ 🇳🇱 Нидерланды #24 ⚡"
   - "★ 🇵🇱 Польша #19 ⚡"
   - "🇮🇹 Италия #3 ⚡"
@@ -2330,7 +2315,6 @@ proxy-groups:
   - "🇪🇪 Эстония #16 ⚡"
   - "🇫🇮 Финляндия #26 ⚡"
   - "🇪🇪 Эстония #17 ⚡"
-  - "🇵🇱 Польша #19 ⚡"
   - "🇺🇸 США #5 ⚡"
   - "🇩🇪 Германия #30 ⚡"
   - "🇳🇱 Нидерланды #26 ⚡"
@@ -2338,6 +2322,7 @@ proxy-groups:
   - "★ 🇳🇱 Нидерланды #27 ⚡"
   - "🇷🇺 Москва #3 ⚡"
   - "yt-ee5"
+  - "★ 🇦🇺 Австралия ⚡"
 - name: "SELECT"
   type: select
   proxies:
@@ -2367,6 +2352,7 @@ proxy-groups:
   - "🇧🇬 Болгария #1 ⚡"
   - "🇳🇱 Нидерланды #2 ⚡"
   - "🇨🇦 Канада #2 ⚡"
+  - "★ 🇦🇺 Австралия ⚡"
 - name: "B_IG"
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -2435,7 +2421,6 @@ proxy-groups:
   - "n1-ee13"
   - "n1-fi13"
   - "n1-ee14"
-  - "n1-pl15"
   - "n1-uslg1"
   - "n1-delg1"
   - "n1-pl10"
@@ -2501,15 +2486,15 @@ proxy-groups:
   - "🇵🇱 Польша #15 ⚡"
   - "🇵🇱 Польша #16"
   - "🇵🇱 Польша #17"
-  - "🇳🇱 Нидерланды #19 ⚡"
-  - "🇳🇱 Нидерланды #20 ⚡"
-  - "🇳🇱 Нидерланды #21 ⚡"
+  - "🇳🇱 Нидерланды #19"
+  - "🇳🇱 Нидерланды #20"
+  - "🇳🇱 Нидерланды #21"
   - "🇳🇱 Нидерланды #22 ^~2~^"
   - "🇫🇷 Франция #9 ⚡"
   - "🇫🇷 Франция #10 ⚡"
-  - "🇪🇪 Эстония #15 ⚡"
+  - "🇪🇪 Эстония #15"
   - "🇩🇪 Германия #22"
-  - "🇵🇱 Польша #18 ⚡"
+  - "🇵🇱 Польша #18"
   - "🇳🇱 Нидерланды #22"
   - "🇫🇮 Финляндия #23"
   - "🇫🇮 Финляндия #24"
@@ -2520,7 +2505,7 @@ proxy-groups:
   - "🇨🇭 Швейцария #1 ⚡"
   - "🇳🇱 Нидерланды #23 ⚡"
   - "★ 🇩🇪 Германия #27 ⚡"
-  - "★ 🇩🇪 Германия #25 ⚡"
+  - "★ 🇩🇪 Германия #25"
   - "★ 🇳🇱 Нидерланды #24 ⚡"
   - "★ 🇵🇱 Польша #19 ⚡"
   - "🇮🇹 Италия #3 ⚡"
@@ -2529,7 +2514,6 @@ proxy-groups:
   - "🇪🇪 Эстония #16 ⚡"
   - "🇫🇮 Финляндия #26 ⚡"
   - "🇪🇪 Эстония #17 ⚡"
-  - "🇵🇱 Польша #19 ⚡"
   - "🇺🇸 США #5 ⚡"
   - "🇩🇪 Германия #30 ⚡"
   - "🇳🇱 Нидерланды #26 ⚡"
@@ -2574,10 +2558,10 @@ proxy-groups:
   - "🇫🇷 Франция #9 ⚡"
   - "🇵🇱 Польша #16"
   - "🇵🇱 Польша #17"
-  - "🇳🇱 Нидерланды #21 ⚡"
-  - "🇪🇪 Эстония #15 ⚡"
+  - "🇳🇱 Нидерланды #21"
+  - "🇪🇪 Эстония #15"
   - "🇩🇪 Германия #22"
-  - "🇵🇱 Польша #18 ⚡"
+  - "🇵🇱 Польша #18"
   - "🇳🇱 Нидерланды #22"
   - "🇫🇮 Финляндия #23"
   - "🇭🇰 Гонконг #5"
@@ -2587,7 +2571,7 @@ proxy-groups:
   - "🇨🇭 Швейцария #1 ⚡"
   - "🇳🇱 Нидерланды #23 ⚡"
   - "★ 🇩🇪 Германия #27 ⚡"
-  - "★ 🇩🇪 Германия #25 ⚡"
+  - "★ 🇩🇪 Германия #25"
   - "★ 🇵🇱 Польша #19 ⚡"
   - "🇮🇹 Италия #3 ⚡"
   - "★ 🇬🇧 Британия #6"
@@ -2645,15 +2629,15 @@ proxy-groups:
   - "🇵🇱 Польша #15 ⚡"
   - "🇵🇱 Польша #16"
   - "🇵🇱 Польша #17"
-  - "🇳🇱 Нидерланды #19 ⚡"
-  - "🇳🇱 Нидерланды #20 ⚡"
-  - "🇳🇱 Нидерланды #21 ⚡"
+  - "🇳🇱 Нидерланды #19"
+  - "🇳🇱 Нидерланды #20"
+  - "🇳🇱 Нидерланды #21"
   - "🇳🇱 Нидерланды #22 ^~2~^"
   - "🇫🇷 Франция #9 ⚡"
   - "🇫🇷 Франция #10 ⚡"
-  - "🇪🇪 Эстония #15 ⚡"
+  - "🇪🇪 Эстония #15"
   - "🇩🇪 Германия #22"
-  - "🇵🇱 Польша #18 ⚡"
+  - "🇵🇱 Польша #18"
   - "🇳🇱 Нидерланды #22"
   - "🇫🇮 Финляндия #23"
   - "🇫🇮 Финляндия #24"
@@ -2664,7 +2648,7 @@ proxy-groups:
   - "🇨🇭 Швейцария #1 ⚡"
   - "🇳🇱 Нидерланды #23 ⚡"
   - "★ 🇩🇪 Германия #27 ⚡"
-  - "★ 🇩🇪 Германия #25 ⚡"
+  - "★ 🇩🇪 Германия #25"
   - "★ 🇳🇱 Нидерланды #24 ⚡"
   - "★ 🇵🇱 Польша #19 ⚡"
   - "🇮🇹 Италия #3 ⚡"
@@ -2673,7 +2657,6 @@ proxy-groups:
   - "🇪🇪 Эстония #16 ⚡"
   - "🇫🇮 Финляндия #26 ⚡"
   - "🇪🇪 Эстония #17 ⚡"
-  - "🇵🇱 Польша #19 ⚡"
   - "🇺🇸 США #5 ⚡"
   - "🇩🇪 Германия #30 ⚡"
   - "🇳🇱 Нидерланды #26 ⚡"
@@ -2681,6 +2664,7 @@ proxy-groups:
   - "★ 🇳🇱 Нидерланды #27 ⚡"
   - "🇷🇺 Москва #3 ⚡"
   - "yt-ee5"
+  - "★ 🇦🇺 Австралия ⚡"
 
 rules:
 - DOMAIN-SUFFIX,azmov.ru,B_UNI
