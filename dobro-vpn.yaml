@@ -4,7 +4,7 @@
 # Rules are the UNION of all variants (one global rules list, first match wins).
 # For the exact per-variant routing, use the matching dobro-vpn-variant-XX.yaml.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-12-03T18:29:49Z
+# updated: 2026-12-04T04:10:31Z
 # proxies: 12 | groups: 2 | rules: 270 | dns policy: 0
 
 port: 7890
