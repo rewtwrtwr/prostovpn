@@ -3,8 +3,8 @@
 # nodes in this variant: 🌎 Универсальный №3
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-12-28T21:11:10Z
-# proxies: 50 | groups: 4 | rules: 264 | dns policy: 0
+# updated: 2026-12-28T22:22:23Z
+# proxies: 51 | groups: 4 | rules: 264 | dns policy: 0
 
 port: 7890
 socks-port: 7891
@@ -81,7 +81,7 @@ proxies:
   reality-opts:
     public-key: SkyzgjIEbc31CI8T9YW4K0h2YXbVi0uSdWRAPDs9qV8
     short-id: fe169e993e6a9c98
-- name: "🇫🇷 Франция #10"
+- name: "🇫🇷 Франция #10 ⚡"
   type: vless
   server: 194.122.84.74
   port: 54303
@@ -207,7 +207,7 @@ proxies:
   reality-opts:
     public-key: YSI5sIzEOZ0VQMKsqTsTvXg5ACdiIXHQF7_YuYejk10
     short-id: 7e8c81f66e34c9ed
-- name: "🇩🇪 Германия #33"
+- name: "🇩🇪 Германия #33 ⚡"
   type: vless
   server: 31.76.111.104
   port: 54433
@@ -249,7 +249,7 @@ proxies:
   reality-opts:
     public-key: RewhgyZ8FC3ofWv_YEomM3XUhsl3AfMxsmrpY2DA6C4
     short-id: 65ad5e07040c5f9b
-- name: "🇩🇪 Германия #22"
+- name: "🇩🇪 Германия #22 ⚡"
   type: vless
   server: 217.60.179.138
   port: 54334
@@ -263,7 +263,7 @@ proxies:
   reality-opts:
     public-key: 51XmrDfwxR68TPOkDcUOpxQ42ord67iCx0lQMbXlNEA
     short-id: 1e743c114eaf0646
-- name: "★ 🇩🇪 Германия #14"
+- name: "★ 🇩🇪 Германия #14 ⚡"
   type: vless
   server: 201.8.71.136
   port: 443
@@ -473,6 +473,20 @@ proxies:
   reality-opts:
     public-key: y52KMxaIrt5onAjykzIYcDeesAMSVoXIjLjUk0F1BCU
     short-id: b46e988d93350b0a
+- name: "uni-ee1"
+  type: vless
+  server: 31.56.187.246
+  port: 8790
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: static-1c41bd.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: dzc73376TXGhzhfPgBCYEHzUp2-cBSdCK2wgPuWNFFI
+    short-id: 6a7bd2
 - name: "uni-ee6"
   type: vless
   server: 132.243.65.1
@@ -664,11 +678,12 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
+  - "uni-ee1"
   - "🇪🇪 Эстония #2 ⚡"
   - "uni-ee6"
   - "uni-es1"
   - "🤖 Нейросети 🇬🇧 Британия"
-  - "★ 🇩🇪 Германия #14"
+  - "★ 🇩🇪 Германия #14 ⚡"
   - "uni-pde5"
   - "★ 🇪🇪 Эстония #6"
   - "★ 🇪🇪 Эстония #7 ⚡"
@@ -689,8 +704,8 @@ proxy-groups:
   - "🇩🇪 Германия #19"
   - "🇩🇪 Германия #20"
   - "🇫🇷 Франция #9"
-  - "🇫🇷 Франция #10"
-  - "🇩🇪 Германия #22"
+  - "🇫🇷 Франция #10 ⚡"
+  - "🇩🇪 Германия #22 ⚡"
   - "🇵🇱 Польша #18"
   - "🇳🇱 Нидерланды #22 ⚡"
   - "★ 🇬🇧 Британия #6 ⚡"
@@ -698,7 +713,7 @@ proxy-groups:
   - "🇺🇸 США #5 ⚡"
   - "🇩🇪 Германия #30 ⚡"
   - "🇳🇱 Нидерланды #26 ⚡"
-  - "🇩🇪 Германия #33"
+  - "🇩🇪 Германия #33 ⚡"
   - "★ 🇳🇱 Нидерланды #27 ⚡"
   - "uni-lon1"
 - name: "🌎 Универсальный №3 (2)"

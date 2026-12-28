@@ -1,10 +1,10 @@
 # dobro-vpn-variant-02.yaml — Clash/Mihomo config for ONE routing variant, do not edit manually
-# variant 2/15 | elements: 15 | xray rules: 13 -> clash rules: 248
-# nodes in this variant: ★ 🇩🇪 Германия #14, ★ 🇪🇪 Эстония #6, ★ 🇪🇪 Эстония #7 ⚡, ★ 🇵🇱 Польша #8, ★ 🇵🇱 Польша #9 ⚡, 🇨🇦 Канада #2, 🇪🇪 Эстония #10, 🇪🇪 Эстония #11 ...
+# variant 2/15 | elements: 18 | xray rules: 13 -> clash rules: 248
+# nodes in this variant: ★ 🇩🇪 Германия #14 ⚡, ★ 🇪🇪 Эстония #6, ★ 🇪🇪 Эстония #7 ⚡, ★ 🇵🇱 Польша #8, ★ 🇵🇱 Польша #9 ⚡, 🇨🇦 Канада #2, 🇪🇪 Эстония #10, 🇪🇪 Эстония #11 ...
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-12-28T21:11:10Z
-# proxies: 27 | groups: 2 | rules: 249 | dns policy: 0
+# updated: 2026-12-28T22:22:23Z
+# proxies: 30 | groups: 2 | rules: 249 | dns policy: 0
 
 port: 7890
 socks-port: 7891
@@ -165,7 +165,49 @@ proxies:
   reality-opts:
     public-key: YSI5sIzEOZ0VQMKsqTsTvXg5ACdiIXHQF7_YuYejk10
     short-id: 7e8c81f66e34c9ed
-- name: "★ 🇩🇪 Германия #14"
+- name: "🇪🇪 Эстония #3 ⚡"
+  type: vless
+  server: 31.56.187.246
+  port: 2087
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: static-1c41bd.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: C-hxC8eJRXEuP7EbLXbRMm39daqlWWHzXABSOtB7ni8
+    short-id: 6c7ed756289fb2ce
+- name: "🇪🇪 Эстония #4 ⚡"
+  type: vless
+  server: 31.56.187.246
+  port: 8443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: static-1c41bd.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: C-hxC8eJRXEuP7EbLXbRMm39daqlWWHzXABSOtB7ni8
+    short-id: ff964ccded84289c
+- name: "🇪🇪 Эстония #5 ⚡"
+  type: vless
+  server: 31.56.187.246
+  port: 8765
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: static-1c41bd.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: dzc73376TXGhzhfPgBCYEHzUp2-cBSdCK2wgPuWNFFI
+    short-id: 6a7bd2
+- name: "★ 🇩🇪 Германия #14 ⚡"
   type: vless
   server: 201.8.71.136
   port: 443
@@ -339,7 +381,10 @@ proxy-groups:
   - "🇪🇪 Эстония #10"
   - "🇪🇪 Эстония #11"
   - "🇪🇪 Эстония #14"
-  - "★ 🇩🇪 Германия #14"
+  - "🇪🇪 Эстония #3 ⚡"
+  - "🇪🇪 Эстония #4 ⚡"
+  - "🇪🇪 Эстония #5 ⚡"
+  - "★ 🇩🇪 Германия #14 ⚡"
   - "🇫🇮 Финляндия #9 ⚡"
   - "🇫🇮 Финляндия #10 ⚡"
   - "🇫🇮 Финляндия #14 ⚡"

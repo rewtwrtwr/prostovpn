@@ -3,8 +3,8 @@
 # nodes in this variant: 🇪🇺 Европа [АВТОВЫБОР ⭐]
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-12-28T21:11:10Z
-# proxies: 18 | groups: 2 | rules: 257 | dns policy: 0
+# updated: 2026-12-28T22:22:23Z
+# proxies: 19 | groups: 2 | rules: 257 | dns policy: 0
 
 port: 7890
 socks-port: 7891
@@ -53,6 +53,20 @@ proxies:
   reality-opts:
     public-key: euxdU384x5_UddyM6UE4RpVRsl9Z2xFhQ-mE1ydzhnQ
     short-id: cc838404c247aa9a
+- name: "🇪🇪 Эстония #5 ⚡"
+  type: vless
+  server: 31.56.187.246
+  port: 8765
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: static-1c41bd.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: dzc73376TXGhzhfPgBCYEHzUp2-cBSdCK2wgPuWNFFI
+    short-id: 6a7bd2
 - name: "🇩🇪 Германия #32 ⚡"
   type: vless
   server: cdn-de.pixlora.org
@@ -203,6 +217,7 @@ proxy-groups:
   lazy: true
   proxies:
   - "🇪🇺 Европа [АВТОВЫБОР ⭐]"
+  - "🇪🇪 Эстония #5 ⚡"
   - "🇩🇪 Германия #32 ⚡"
   - "🇫🇮 Финляндия #27 ⚡"
   - "🇳🇱 Нидерланды #26 ⚡"

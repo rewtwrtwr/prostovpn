@@ -3,7 +3,7 @@
 # nodes in this variant: 🇩🇪 Германия [АВТОВЫБОР ⭐]
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-12-28T21:11:10Z
+# updated: 2026-12-28T22:22:23Z
 # proxies: 23 | groups: 3 | rules: 250 | dns policy: 0
 
 port: 7890
@@ -53,7 +53,7 @@ proxies:
   reality-opts:
     public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
     short-id: dcb80b2936e64257
-- name: "🇩🇪 Германия #33"
+- name: "🇩🇪 Германия #33 ⚡"
   type: vless
   server: 31.76.111.104
   port: 54433
@@ -95,7 +95,7 @@ proxies:
   reality-opts:
     public-key: RewhgyZ8FC3ofWv_YEomM3XUhsl3AfMxsmrpY2DA6C4
     short-id: 65ad5e07040c5f9b
-- name: "🇩🇪 Германия #22"
+- name: "🇩🇪 Германия #22 ⚡"
   type: vless
   server: 217.60.179.138
   port: 54334
@@ -123,7 +123,7 @@ proxies:
   reality-opts:
     public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
     short-id: bcb391c3b1048e51
-- name: "★ 🇩🇪 Германия #14"
+- name: "★ 🇩🇪 Германия #14 ⚡"
   type: vless
   server: 201.8.71.136
   port: 443
@@ -273,12 +273,12 @@ proxy-groups:
   lazy: true
   proxies:
   - "🇩🇪 Германия #32 ⚡"
-  - "🇩🇪 Германия #33"
+  - "🇩🇪 Германия #33 ⚡"
   - "🇩🇪 Германия #30 ⚡"
   - "🇩🇪 Германия #19"
-  - "🇩🇪 Германия #22"
+  - "🇩🇪 Германия #22 ⚡"
   - "🇩🇪 Германия #34 ⚡"
-  - "★ 🇩🇪 Германия #14"
+  - "★ 🇩🇪 Германия #14 ⚡"
   - "★ 🇩🇪 Германия #29 ⚡"
   - "🇩🇪 Германия #20"
   - "uni-pl2"
@@ -296,12 +296,12 @@ proxy-groups:
   lazy: true
   proxies:
   - "🇩🇪 Германия #32 ⚡"
-  - "🇩🇪 Германия #33"
+  - "🇩🇪 Германия #33 ⚡"
   - "🇩🇪 Германия #30 ⚡"
   - "🇩🇪 Германия #19"
-  - "🇩🇪 Германия #22"
+  - "🇩🇪 Германия #22 ⚡"
   - "🇩🇪 Германия #34 ⚡"
-  - "★ 🇩🇪 Германия #14"
+  - "★ 🇩🇪 Германия #14 ⚡"
   - "★ 🇩🇪 Германия #29 ⚡"
   - "🇩🇪 Германия #20"
   - "uni-pl2"

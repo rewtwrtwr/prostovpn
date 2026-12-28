@@ -4,8 +4,8 @@
 # Rules are the UNION of all variants (one global rules list, first match wins).
 # For the exact per-variant routing, use the matching dobro-vpn-variant-XX.yaml.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-12-28T21:11:10Z
-# proxies: 201 | groups: 33 | rules: 602 | dns policy: 7
+# updated: 2026-12-28T22:22:23Z
+# proxies: 207 | groups: 33 | rules: 602 | dns policy: 7
 
 port: 7890
 socks-port: 7891
@@ -1133,7 +1133,7 @@ proxies:
   reality-opts:
     public-key: SkyzgjIEbc31CI8T9YW4K0h2YXbVi0uSdWRAPDs9qV8
     short-id: fe169e993e6a9c98
-- name: "🇫🇷 Франция #10"
+- name: "🇫🇷 Франция #10 ⚡"
   type: vless
   server: 194.122.84.74
   port: 54303
@@ -1203,7 +1203,7 @@ proxies:
   reality-opts:
     public-key: 5PPcTPw3OOm7wP3I-7O2O7aSGHe163PV6COcyYXf3FU
     short-id: 4dfcb21821260224
-- name: "🇷🇺 Москва #2"
+- name: "🇷🇺 Москва #2 ⚡"
   type: vless
   server: 138.124.14.106
   port: 8443
@@ -1469,6 +1469,48 @@ proxies:
   reality-opts:
     public-key: YSI5sIzEOZ0VQMKsqTsTvXg5ACdiIXHQF7_YuYejk10
     short-id: 7e8c81f66e34c9ed
+- name: "🇪🇪 Эстония #3 ⚡"
+  type: vless
+  server: 31.56.187.246
+  port: 2087
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: static-1c41bd.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: C-hxC8eJRXEuP7EbLXbRMm39daqlWWHzXABSOtB7ni8
+    short-id: 6c7ed756289fb2ce
+- name: "🇪🇪 Эстония #4 ⚡"
+  type: vless
+  server: 31.56.187.246
+  port: 8443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: static-1c41bd.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: C-hxC8eJRXEuP7EbLXbRMm39daqlWWHzXABSOtB7ni8
+    short-id: ff964ccded84289c
+- name: "🇪🇪 Эстония #5 ⚡"
+  type: vless
+  server: 31.56.187.246
+  port: 8765
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: static-1c41bd.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: dzc73376TXGhzhfPgBCYEHzUp2-cBSdCK2wgPuWNFFI
+    short-id: 6a7bd2
 - name: "🇪🇪 Эстония #18 ⚡"
   type: vless
   server: media-ee.pixlora.org
@@ -1525,7 +1567,7 @@ proxies:
   reality-opts:
     public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
     short-id: dcb80b2936e64257
-- name: "🇩🇪 Германия #33"
+- name: "🇩🇪 Германия #33 ⚡"
   type: vless
   server: 31.76.111.104
   port: 54433
@@ -1567,7 +1609,7 @@ proxies:
   reality-opts:
     public-key: RewhgyZ8FC3ofWv_YEomM3XUhsl3AfMxsmrpY2DA6C4
     short-id: 65ad5e07040c5f9b
-- name: "🇩🇪 Германия #22"
+- name: "🇩🇪 Германия #22 ⚡"
   type: vless
   server: 217.60.179.138
   port: 54334
@@ -1595,7 +1637,7 @@ proxies:
   reality-opts:
     public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
     short-id: bcb391c3b1048e51
-- name: "★ 🇩🇪 Германия #14"
+- name: "★ 🇩🇪 Германия #14 ⚡"
   type: vless
   server: 201.8.71.136
   port: 443
@@ -1903,6 +1945,20 @@ proxies:
   reality-opts:
     public-key: y52KMxaIrt5onAjykzIYcDeesAMSVoXIjLjUk0F1BCU
     short-id: b46e988d93350b0a
+- name: "uni-ee1"
+  type: vless
+  server: 31.56.187.246
+  port: 8790
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: static-1c41bd.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: dzc73376TXGhzhfPgBCYEHzUp2-cBSdCK2wgPuWNFFI
+    short-id: 6a7bd2
 - name: "uni-ee6"
   type: vless
   server: 132.243.65.1
@@ -2043,6 +2099,21 @@ proxies:
   reality-opts:
     public-key: WZTTNKvzoqVU8FBl8r8_Fn0uWNKTJQz_uqpBY2NlkCk
     short-id: 6432a9392e4d01b7
+- name: "n1-ee1"
+  type: vless
+  server: 31.56.187.246
+  port: 2053
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: grpc
+  tls: true
+  servername: static-1c41bd.dobry.monster
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: dzc73376TXGhzhfPgBCYEHzUp2-cBSdCK2wgPuWNFFI
+    short-id: 6a7bd2
+  grpc-opts:
+    grpc-service-name: "iosgrpc"
 - name: "n1-es1"
   type: vless
   server: 179.255.189.65
@@ -2508,6 +2579,18 @@ proxies:
     short-id: bcb391c3b1048e51
   grpc-opts:
     grpc-service-name: "iosgrpc"
+- name: "ws-ee1"
+  type: vless
+  server: 31.56.187.246
+  port: 2096
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: ws
+  tls: true
+  servername: api-ee1.vless.site
+  alpn: [http/1.1]
+  ws-opts:
+    path: "/assets/63c4da4fde984f"
 - name: "ws-ee5"
   type: vless
   server: 95.85.249.199
@@ -2859,12 +2942,12 @@ proxy-groups:
   - "★ 🇨🇦 Канада #5 ⚡"
   - "★ 🇨🇦 Канада #7 ⚡"
   - "🇫🇷 Франция #9"
-  - "🇫🇷 Франция #10"
+  - "🇫🇷 Франция #10 ⚡"
   - "🇫🇷 Франция #12 ⚡"
   - "★ 🇫🇷 Франция #11 ⚡"
   - "★ 🇫🇷 Франция #13 ⚡"
   - "🇷🇺 Москва #1"
-  - "🇷🇺 Москва #2"
+  - "🇷🇺 Москва #2 ⚡"
   - "🇷🇺 Москва #3"
   - "🇷🇺 Москва #13 ⚡"
   - "★ 🇷🇺 Москва #7 ⚡"
@@ -2883,16 +2966,19 @@ proxy-groups:
   - "🇪🇪 Эстония #10"
   - "🇪🇪 Эстония #11"
   - "🇪🇪 Эстония #14"
+  - "🇪🇪 Эстония #3 ⚡"
+  - "🇪🇪 Эстония #4 ⚡"
+  - "🇪🇪 Эстония #5 ⚡"
   - "🇪🇪 Эстония #18 ⚡"
   - "★ 🇪🇪 Эстония #16 ⚡"
   - "★ 🇪🇪 Эстония #19 ⚡"
   - "🇩🇪 Германия #32 ⚡"
-  - "🇩🇪 Германия #33"
+  - "🇩🇪 Германия #33 ⚡"
   - "🇩🇪 Германия #30 ⚡"
   - "🇩🇪 Германия #19"
-  - "🇩🇪 Германия #22"
+  - "🇩🇪 Германия #22 ⚡"
   - "🇩🇪 Германия #34 ⚡"
-  - "★ 🇩🇪 Германия #14"
+  - "★ 🇩🇪 Германия #14 ⚡"
   - "★ 🇩🇪 Германия #29 ⚡"
   - "🇫🇮 Финляндия #27 ⚡"
   - "🇫🇮 Финляндия #9 ⚡"
@@ -2914,6 +3000,7 @@ proxy-groups:
   - "★ 🇬🇧 Британия #6 ⚡"
   - "🇩🇪 Германия #20"
   - "🇳🇱 Нидерланды #22"
+  - "uni-ee1"
   - "uni-ee6"
   - "uni-es1"
   - "uni-pde5"
@@ -2924,6 +3011,7 @@ proxy-groups:
   - "ai-nl4"
   - "yt-ee5"
   - "yt-pl15"
+  - "n1-ee1"
   - "n1-es1"
   - "n1-gb2"
   - "n1-pde4"
@@ -2955,6 +3043,7 @@ proxy-groups:
   - "n1-pl10"
   - "n1-pixnl1"
   - "n1-lon1"
+  - "ws-ee1"
   - "ws-ee5"
   - "ws-ee6"
   - "ws-es1"
@@ -3085,7 +3174,7 @@ proxy-groups:
   - "★ 🇨🇦 Канада #5 ⚡"
   - "★ 🇨🇦 Канада #7 ⚡"
   - "🇫🇷 Франция #9"
-  - "🇫🇷 Франция #10"
+  - "🇫🇷 Франция #10 ⚡"
   - "🇫🇷 Франция #12 ⚡"
   - "★ 🇫🇷 Франция #11 ⚡"
   - "★ 🇫🇷 Франция #13 ⚡"
@@ -3101,10 +3190,10 @@ proxy-groups:
   - "★ 🇪🇪 Эстония #16 ⚡"
   - "★ 🇪🇪 Эстония #19 ⚡"
   - "🇩🇪 Германия #32 ⚡"
-  - "🇩🇪 Германия #33"
+  - "🇩🇪 Германия #33 ⚡"
   - "🇩🇪 Германия #30 ⚡"
   - "🇩🇪 Германия #19"
-  - "🇩🇪 Германия #22"
+  - "🇩🇪 Германия #22 ⚡"
   - "🇩🇪 Германия #34 ⚡"
   - "★ 🇩🇪 Германия #29 ⚡"
   - "🇫🇮 Финляндия #27 ⚡"
@@ -3141,7 +3230,10 @@ proxy-groups:
   - "🇪🇪 Эстония #10"
   - "🇪🇪 Эстония #11"
   - "🇪🇪 Эстония #14"
-  - "★ 🇩🇪 Германия #14"
+  - "🇪🇪 Эстония #3 ⚡"
+  - "🇪🇪 Эстония #4 ⚡"
+  - "🇪🇪 Эстония #5 ⚡"
+  - "★ 🇩🇪 Германия #14 ⚡"
   - "🇫🇮 Финляндия #9 ⚡"
   - "🇫🇮 Финляндия #10 ⚡"
   - "🇫🇮 Финляндия #14 ⚡"
@@ -3154,7 +3246,7 @@ proxy-groups:
   proxies:
   - "🇷🇺 Москва #1"
   - "uni-pl2"
-  - "🇷🇺 Москва #2"
+  - "🇷🇺 Москва #2 ⚡"
   - "🇷🇺 Москва #3"
   - "★ 🇷🇺 Москва #7 ⚡"
 - name: "V04"
@@ -3176,11 +3268,12 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
+  - "uni-ee1"
   - "🇪🇪 Эстония #2 ⚡"
   - "uni-ee6"
   - "uni-es1"
   - "🤖 Нейросети 🇬🇧 Британия"
-  - "★ 🇩🇪 Германия #14"
+  - "★ 🇩🇪 Германия #14 ⚡"
   - "uni-pde5"
   - "★ 🇪🇪 Эстония #6"
   - "★ 🇪🇪 Эстония #7 ⚡"
@@ -3201,8 +3294,8 @@ proxy-groups:
   - "🇩🇪 Германия #19"
   - "🇩🇪 Германия #20"
   - "🇫🇷 Франция #9"
-  - "🇫🇷 Франция #10"
-  - "🇩🇪 Германия #22"
+  - "🇫🇷 Франция #10 ⚡"
+  - "🇩🇪 Германия #22 ⚡"
   - "🇵🇱 Польша #18"
   - "🇳🇱 Нидерланды #22 ⚡"
   - "★ 🇬🇧 Британия #6 ⚡"
@@ -3210,12 +3303,12 @@ proxy-groups:
   - "🇺🇸 США #5 ⚡"
   - "🇩🇪 Германия #30 ⚡"
   - "🇳🇱 Нидерланды #26 ⚡"
-  - "🇩🇪 Германия #33"
+  - "🇩🇪 Германия #33 ⚡"
   - "★ 🇳🇱 Нидерланды #27 ⚡"
   - "uni-lon1"
   - "ai-fr6"
   - "ai-nl4"
-  - "🇷🇺 Москва #2"
+  - "🇷🇺 Москва #2 ⚡"
   - "🇷🇺 Москва #3"
   - "yt-ee5"
   - "yt-pl15"
@@ -3236,6 +3329,7 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
+  - "n1-ee1"
   - "n1-es1"
   - "n1-gb2"
   - "n1-pde4"
@@ -3276,11 +3370,12 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
+  - "uni-ee1"
   - "🇪🇪 Эстония #2 ⚡"
   - "uni-ee6"
   - "uni-es1"
   - "🤖 Нейросети 🇬🇧 Британия"
-  - "★ 🇩🇪 Германия #14"
+  - "★ 🇩🇪 Германия #14 ⚡"
   - "uni-pde5"
   - "★ 🇪🇪 Эстония #6"
   - "★ 🇪🇪 Эстония #7 ⚡"
@@ -3301,8 +3396,8 @@ proxy-groups:
   - "🇩🇪 Германия #19"
   - "🇩🇪 Германия #20"
   - "🇫🇷 Франция #9"
-  - "🇫🇷 Франция #10"
-  - "🇩🇪 Германия #22"
+  - "🇫🇷 Франция #10 ⚡"
+  - "🇩🇪 Германия #22 ⚡"
   - "🇵🇱 Польша #18"
   - "🇳🇱 Нидерланды #22 ⚡"
   - "★ 🇬🇧 Британия #6 ⚡"
@@ -3310,15 +3405,16 @@ proxy-groups:
   - "🇺🇸 США #5 ⚡"
   - "🇩🇪 Германия #30 ⚡"
   - "🇳🇱 Нидерланды #26 ⚡"
-  - "🇩🇪 Германия #33"
+  - "🇩🇪 Германия #33 ⚡"
   - "★ 🇳🇱 Нидерланды #27 ⚡"
   - "uni-lon1"
   - "ai-fr6"
   - "ai-nl4"
-  - "🇷🇺 Москва #2"
+  - "🇷🇺 Москва #2 ⚡"
   - "🇷🇺 Москва #3"
   - "yt-ee5"
   - "yt-pl15"
+  - "ws-ee1"
   - "ws-ee5"
   - "ws-ee6"
   - "ws-es1"
@@ -3382,12 +3478,12 @@ proxy-groups:
   lazy: true
   proxies:
   - "🇩🇪 Германия #32 ⚡"
-  - "🇩🇪 Германия #33"
+  - "🇩🇪 Германия #33 ⚡"
   - "🇩🇪 Германия #30 ⚡"
   - "🇩🇪 Германия #19"
-  - "🇩🇪 Германия #22"
+  - "🇩🇪 Германия #22 ⚡"
   - "🇩🇪 Германия #34 ⚡"
-  - "★ 🇩🇪 Германия #14"
+  - "★ 🇩🇪 Германия #14 ⚡"
   - "★ 🇩🇪 Германия #29 ⚡"
   - "🇩🇪 Германия #20"
   - "uni-pl2"
@@ -3400,6 +3496,7 @@ proxy-groups:
   lazy: true
   proxies:
   - "🇪🇺 Европа [АВТОВЫБОР ⭐]"
+  - "🇪🇪 Эстония #5 ⚡"
   - "🇩🇪 Германия #32 ⚡"
   - "🇫🇮 Финляндия #27 ⚡"
   - "🇳🇱 Нидерланды #26 ⚡"
@@ -3465,11 +3562,12 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
+  - "uni-ee1"
   - "🇪🇪 Эстония #2 ⚡"
   - "uni-ee6"
   - "uni-es1"
   - "🤖 Нейросети 🇬🇧 Британия"
-  - "★ 🇩🇪 Германия #14"
+  - "★ 🇩🇪 Германия #14 ⚡"
   - "uni-pde5"
   - "★ 🇪🇪 Эстония #6"
   - "★ 🇪🇪 Эстония #7 ⚡"
@@ -3490,8 +3588,8 @@ proxy-groups:
   - "🇩🇪 Германия #19"
   - "🇩🇪 Германия #20"
   - "🇫🇷 Франция #9"
-  - "🇫🇷 Франция #10"
-  - "🇩🇪 Германия #22"
+  - "🇫🇷 Франция #10 ⚡"
+  - "🇩🇪 Германия #22 ⚡"
   - "🇵🇱 Польша #18"
   - "🇳🇱 Нидерланды #22 ⚡"
   - "★ 🇬🇧 Британия #6 ⚡"
@@ -3499,12 +3597,12 @@ proxy-groups:
   - "🇺🇸 США #5 ⚡"
   - "🇩🇪 Германия #30 ⚡"
   - "🇳🇱 Нидерланды #26 ⚡"
-  - "🇩🇪 Германия #33"
+  - "🇩🇪 Германия #33 ⚡"
   - "★ 🇳🇱 Нидерланды #27 ⚡"
   - "uni-lon1"
   - "ai-fr6"
   - "ai-nl4"
-  - "🇷🇺 Москва #2"
+  - "🇷🇺 Москва #2 ⚡"
   - "🇷🇺 Москва #3"
   - "yt-ee5"
   - "yt-pl15"
@@ -3575,8 +3673,8 @@ proxy-groups:
   proxies:
   - "🇪🇪 Эстония #2 ⚡"
   - "uni-lon1"
-  - "🇩🇪 Германия #33"
-  - "🇩🇪 Германия #22"
+  - "🇩🇪 Германия #33 ⚡"
+  - "🇩🇪 Германия #22 ⚡"
 - name: "B_TT"
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -3592,11 +3690,12 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
+  - "uni-ee1"
   - "🇪🇪 Эстония #2 ⚡"
   - "uni-ee6"
   - "uni-es1"
   - "🤖 Нейросети 🇬🇧 Британия"
-  - "★ 🇩🇪 Германия #14"
+  - "★ 🇩🇪 Германия #14 ⚡"
   - "uni-pde5"
   - "★ 🇪🇪 Эстония #6"
   - "★ 🇪🇪 Эстония #7 ⚡"
@@ -3617,8 +3716,8 @@ proxy-groups:
   - "🇩🇪 Германия #19"
   - "🇩🇪 Германия #20"
   - "🇫🇷 Франция #9"
-  - "🇫🇷 Франция #10"
-  - "🇩🇪 Германия #22"
+  - "🇫🇷 Франция #10 ⚡"
+  - "🇩🇪 Германия #22 ⚡"
   - "🇵🇱 Польша #18"
   - "🇳🇱 Нидерланды #22 ⚡"
   - "★ 🇬🇧 Британия #6 ⚡"
@@ -3626,7 +3725,7 @@ proxy-groups:
   - "🇺🇸 США #5 ⚡"
   - "🇩🇪 Германия #30 ⚡"
   - "🇳🇱 Нидерланды #26 ⚡"
-  - "🇩🇪 Германия #33"
+  - "🇩🇪 Германия #33 ⚡"
   - "★ 🇳🇱 Нидерланды #27 ⚡"
   - "uni-lon1"
 - name: "B_YT"
@@ -3636,14 +3735,15 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
+  - "uni-ee1"
   - "uni-es1"
   - "uni-pl2"
-  - "🇷🇺 Москва #2"
+  - "🇷🇺 Москва #2 ⚡"
   - "🇷🇺 Москва #3"
   - "yt-ee5"
   - "★ 🇵🇱 Польша #10"
   - "★ 🇵🇱 Польша #9 ⚡"
-  - "🇫🇷 Франция #10"
+  - "🇫🇷 Франция #10 ⚡"
   - "🇫🇷 Франция #9"
   - "🇩🇪 Германия #20"
   - "🇩🇪 Германия #19"
@@ -3651,7 +3751,7 @@ proxy-groups:
   - "🇳🇱 Нидерланды #22"
   - "🇳🇱 Нидерланды #19"
   - "🇳🇱 Нидерланды #21"
-  - "🇩🇪 Германия #22"
+  - "🇩🇪 Германия #22 ⚡"
   - "🇵🇱 Польша #18"
   - "🇳🇱 Нидерланды #22 ⚡"
   - "yt-pl15"
@@ -3665,11 +3765,12 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
+  - "uni-ee1"
   - "🇪🇪 Эстония #2 ⚡"
   - "uni-ee6"
   - "uni-es1"
   - "🤖 Нейросети 🇬🇧 Британия"
-  - "★ 🇩🇪 Германия #14"
+  - "★ 🇩🇪 Германия #14 ⚡"
   - "uni-pde5"
   - "★ 🇪🇪 Эстония #6"
   - "★ 🇪🇪 Эстония #7 ⚡"
@@ -3690,8 +3791,8 @@ proxy-groups:
   - "🇩🇪 Германия #19"
   - "🇩🇪 Германия #20"
   - "🇫🇷 Франция #9"
-  - "🇫🇷 Франция #10"
-  - "🇩🇪 Германия #22"
+  - "🇫🇷 Франция #10 ⚡"
+  - "🇩🇪 Германия #22 ⚡"
   - "🇵🇱 Польша #18"
   - "🇳🇱 Нидерланды #22 ⚡"
   - "★ 🇬🇧 Британия #6 ⚡"
@@ -3699,12 +3800,12 @@ proxy-groups:
   - "🇺🇸 США #5 ⚡"
   - "🇩🇪 Германия #30 ⚡"
   - "🇳🇱 Нидерланды #26 ⚡"
-  - "🇩🇪 Германия #33"
+  - "🇩🇪 Германия #33 ⚡"
   - "★ 🇳🇱 Нидерланды #27 ⚡"
   - "uni-lon1"
   - "ai-fr6"
   - "ai-nl4"
-  - "🇷🇺 Москва #2"
+  - "🇷🇺 Москва #2 ⚡"
   - "🇷🇺 Москва #3"
   - "yt-ee5"
   - "yt-pl15"
@@ -3725,6 +3826,7 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
+  - "n1-ee1"
   - "n1-es1"
   - "n1-gb2"
   - "n1-pde4"
@@ -3805,12 +3907,12 @@ proxy-groups:
   lazy: true
   proxies:
   - "🇩🇪 Германия #32 ⚡"
-  - "🇩🇪 Германия #33"
+  - "🇩🇪 Германия #33 ⚡"
   - "🇩🇪 Германия #30 ⚡"
   - "🇩🇪 Германия #19"
-  - "🇩🇪 Германия #22"
+  - "🇩🇪 Германия #22 ⚡"
   - "🇩🇪 Германия #34 ⚡"
-  - "★ 🇩🇪 Германия #14"
+  - "★ 🇩🇪 Германия #14 ⚡"
   - "★ 🇩🇪 Германия #29 ⚡"
   - "🇩🇪 Германия #20"
   - "uni-pl2"
@@ -3875,11 +3977,12 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
+  - "uni-ee1"
   - "🇪🇪 Эстония #2 ⚡"
   - "uni-ee6"
   - "uni-es1"
   - "🤖 Нейросети 🇬🇧 Британия"
-  - "★ 🇩🇪 Германия #14"
+  - "★ 🇩🇪 Германия #14 ⚡"
   - "uni-pde5"
   - "★ 🇪🇪 Эстония #6"
   - "★ 🇪🇪 Эстония #7 ⚡"
@@ -3900,8 +4003,8 @@ proxy-groups:
   - "🇩🇪 Германия #19"
   - "🇩🇪 Германия #20"
   - "🇫🇷 Франция #9"
-  - "🇫🇷 Франция #10"
-  - "🇩🇪 Германия #22"
+  - "🇫🇷 Франция #10 ⚡"
+  - "🇩🇪 Германия #22 ⚡"
   - "🇵🇱 Польша #18"
   - "🇳🇱 Нидерланды #22 ⚡"
   - "★ 🇬🇧 Британия #6 ⚡"
@@ -3909,12 +4012,12 @@ proxy-groups:
   - "🇺🇸 США #5 ⚡"
   - "🇩🇪 Германия #30 ⚡"
   - "🇳🇱 Нидерланды #26 ⚡"
-  - "🇩🇪 Германия #33"
+  - "🇩🇪 Германия #33 ⚡"
   - "★ 🇳🇱 Нидерланды #27 ⚡"
   - "uni-lon1"
   - "ai-fr6"
   - "ai-nl4"
-  - "🇷🇺 Москва #2"
+  - "🇷🇺 Москва #2 ⚡"
   - "🇷🇺 Москва #3"
   - "yt-ee5"
   - "yt-pl15"
