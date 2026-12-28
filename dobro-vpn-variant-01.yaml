@@ -1,10 +1,10 @@
 # dobro-vpn-variant-01.yaml — Clash/Mihomo config for ONE routing variant, do not edit manually
-# variant 1/1 | elements: 2 | xray rules: 8 -> clash rules: 269
-# nodes in this variant: ⌛ Подписка истекла, 🔅 Продлите → @friendlyvpnbot
+# variant 1/15 | elements: 113 | xray rules: 13 -> clash rules: 275
+# nodes in this variant: ★ 🇦🇪 ОАЭ #3 ⚡, ★ 🇦🇪 ОАЭ ⚡, ★ 🇦🇷 Аргентина #3 ⚡, ★ 🇦🇷 Аргентина ⚡, ★ 🇦🇺 Австралия #3 ⚡, ★ 🇦🇺 Австралия ⚡, ★ 🇧🇷 Бразилия #3 ⚡, ★ 🇧🇷 Бразилия ⚡ ...
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-12-28T11:17:46Z
-# proxies: 12 | groups: 1 | rules: 270 | dns policy: 0
+# updated: 2026-12-28T21:11:10Z
+# proxies: 126 | groups: 2 | rules: 276 | dns policy: 7
 
 port: 7890
 socks-port: 7891
@@ -18,13 +18,1624 @@ dns:
   enable: true
   ipv6: false
   nameserver:
-    - 1.1.1.1
-    - 1.0.0.1
+    - 8.8.8.8
+    - 8.8.4.4
+  nameserver-policy:
+    "+.ru":
+      - 77.88.8.8
+    "+.su":
+      - 77.88.8.8
+    "+.userapi.com":
+      - 77.88.8.8
+    "+.vk.com":
+      - 77.88.8.8
+    "+.xn--p1ai":
+      - 77.88.8.8
+    "+.yandex.com":
+      - 77.88.8.8
+    "+.yandex.net":
+      - 77.88.8.8
   fallback:
     - 8.8.8.8
     - 8.8.4.4
 
 proxies:
+- name: "🇪🇺 Европа [АВТОВЫБОР ⭐]"
+  type: vless
+  server: cdn-pl.pixlora.org
+  port: 58383
+  uuid: a9ea61db-efad-0004-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-pl.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "🇨🇿 Чехия #4 ⚡"
+  type: vless
+  server: media-cz.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0008-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-cz.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇨🇿 Чехия ⚡"
+  type: vless
+  server: cdn-cz.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0008-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-cz.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇨🇿 Чехия #5 ⚡"
+  type: vless
+  server: ingest-prg.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-prg.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇷🇴 Румыния #6 ⚡"
+  type: vless
+  server: media-ro.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0007-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-ro.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇷🇴 Румыния ⚡"
+  type: vless
+  server: cdn-ro.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0007-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-ro.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇷🇴 Румыния #7 ⚡"
+  type: vless
+  server: ingest-buh.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-buh.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇹🇷 Турция #5 ⚡"
+  type: vless
+  server: media-tr.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0011-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-tr.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇹🇷 Турция ⚡"
+  type: vless
+  server: cdn-tr.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0011-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-tr.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇹🇷 Турция #6 ⚡"
+  type: vless
+  server: ingest-ist.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-ist.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇮🇳 Индия #3 ⚡"
+  type: vless
+  server: media-in.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0015-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-in.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇮🇳 Индия ⚡"
+  type: vless
+  server: cdn-in.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0015-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-in.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇮🇳 Индия #4 ⚡"
+  type: vless
+  server: ingest-bom.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-bom.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇦🇪 ОАЭ #2 ⚡"
+  type: vless
+  server: media-ae.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0013-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-ae.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇦🇪 ОАЭ ⚡"
+  type: vless
+  server: cdn-ae.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0013-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-ae.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇦🇪 ОАЭ #3 ⚡"
+  type: vless
+  server: ingest-dxb.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-dxb.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇪🇬 Египет #2 ⚡"
+  type: vless
+  server: media-eg.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0012-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-eg.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇪🇬 Египет ⚡"
+  type: vless
+  server: cdn-eg.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0012-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-eg.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇪🇬 Египет #3 ⚡"
+  type: vless
+  server: ingest-cai.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-cai.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇧🇷 Бразилия #2 ⚡"
+  type: vless
+  server: media-br.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-001f-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-br.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇧🇷 Бразилия ⚡"
+  type: vless
+  server: cdn-br.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-001f-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-br.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇧🇷 Бразилия #3 ⚡"
+  type: vless
+  server: ingest-sao.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-sao.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇦🇷 Аргентина #2 ⚡"
+  type: vless
+  server: media-ar.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0020-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-ar.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇦🇷 Аргентина ⚡"
+  type: vless
+  server: cdn-ar.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0020-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-ar.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇦🇷 Аргентина #3 ⚡"
+  type: vless
+  server: ingest-bue.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-bue.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇰🇷 Южная Корея #2 ⚡"
+  type: vless
+  server: media-kr.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-001a-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-kr.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇰🇷 Южная Корея ⚡"
+  type: vless
+  server: cdn-kr.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-001a-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-kr.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇰🇷 Южная Корея #3 ⚡"
+  type: vless
+  server: ingest-sel.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-sel.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇸🇬 Сингапур #3 ⚡"
+  type: vless
+  server: media-sg.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0017-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-sg.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇸🇬 Сингапур ⚡"
+  type: vless
+  server: cdn-sg.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0017-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-sg.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇸🇬 Сингапур #4 ⚡"
+  type: vless
+  server: ingest-sin.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-sin.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇹🇭 Таиланд #2 ⚡"
+  type: vless
+  server: media-th.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0016-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-th.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇹🇭 Таиланд ⚡"
+  type: vless
+  server: cdn-th.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0016-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-th.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇹🇭 Таиланд #3 ⚡"
+  type: vless
+  server: ingest-bkk.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-bkk.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇮🇩 Индонезия #2 ⚡"
+  type: vless
+  server: media-id.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0018-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-id.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇮🇩 Индонезия ⚡"
+  type: vless
+  server: cdn-id.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0018-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-id.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇮🇩 Индонезия #3 ⚡"
+  type: vless
+  server: ingest-jkt.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-jkt.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇦🇺 Австралия #2 ⚡"
+  type: vless
+  server: media-au.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-001c-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-au.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇦🇺 Австралия ⚡"
+  type: vless
+  server: cdn-au.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-001c-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-au.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇦🇺 Австралия #3 ⚡"
+  type: vless
+  server: ingest-syd.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-syd.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇰🇿 Казахстан #2 ⚡"
+  type: vless
+  server: media-kz.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0014-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-kz.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇰🇿 Казахстан ⚡"
+  type: vless
+  server: cdn-kz.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0014-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-kz.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇰🇿 Казахстан #3 ⚡"
+  type: vless
+  server: ingest-ala.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-ala.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇧🇾 Беларусь #2 ⚡"
+  type: vless
+  server: media-by.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0005-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-by.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇧🇾 Беларусь ⚡"
+  type: vless
+  server: cdn-by.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0005-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-by.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇧🇾 Беларусь #3 ⚡"
+  type: vless
+  server: ingest-msq.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-msq.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇯🇵 Япония #3 ⚡"
+  type: vless
+  server: media-jp.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-001b-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-jp.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇯🇵 Япония #2 ⚡"
+  type: vless
+  server: cdn-jp.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-001b-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-jp.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇯🇵 Япония #4 ⚡"
+  type: vless
+  server: ingest-tyo.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-tyo.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "★ 🇲🇭 Маршалловы Острова #1 ⚡"
+  type: vless
+  server: ingest-maj.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-maj.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇸🇪 Швеция #4 ⚡"
+  type: vless
+  server: media-se.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0003-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-se.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇸🇪 Швеция #3 ⚡"
+  type: vless
+  server: cdn-se.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0003-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-se.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇸🇪 Швеция #5 ⚡"
+  type: vless
+  server: ingest-sto.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-sto.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇪🇸 Испания #3 ⚡"
+  type: vless
+  server: media-es.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-000f-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-es.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇪🇸 Испания #2 ⚡"
+  type: vless
+  server: cdn-es.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-000f-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-es.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇪🇸 Испания #4 ⚡"
+  type: vless
+  server: ingest-mad.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-mad.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇨🇭 Швейцария #3 ⚡"
+  type: vless
+  server: media-ch.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-000d-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-ch.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇨🇭 Швейцария #2 ⚡"
+  type: vless
+  server: cdn-ch.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-000d-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-ch.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇨🇭 Швейцария #4 ⚡"
+  type: vless
+  server: ingest-zrh.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-zrh.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇬🇧 Британия #8 ⚡"
+  type: vless
+  server: media-gb.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-000b-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-gb.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇬🇧 Британия #7 ⚡"
+  type: vless
+  server: cdn-gb.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-000b-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-gb.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇬🇧 Британия #9 ⚡"
+  type: vless
+  server: ingest-lon.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-lon.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇮🇹 Италия #5 ⚡"
+  type: vless
+  server: media-it.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-000e-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-it.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇮🇹 Италия #4 ⚡"
+  type: vless
+  server: cdn-it.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-000e-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-it.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇮🇹 Италия #6 ⚡"
+  type: vless
+  server: ingest-mil.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-mil.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇭🇰 Гонконг #7 ⚡"
+  type: vless
+  server: media-hk.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0019-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-hk.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇭🇰 Гонконг #6 ⚡"
+  type: vless
+  server: cdn-hk.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0019-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-hk.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇭🇰 Гонконг #8 ⚡"
+  type: vless
+  server: ingest-hkg.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-hkg.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇺🇸 США #5 ⚡"
+  type: vless
+  server: 152.234.250.233
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-nyc.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇺🇸 США #3"
+  type: vless
+  server: 152.234.163.21
+  port: 47262
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: nyc2.velravio.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: FFWySf82T7nAK0dkkB6NFMtHZItG7tj8z3J6HI-Pl0g
+    short-id: b174087b939d69ee
+- name: "🇺🇸 США #6 ⚡"
+  type: vless
+  server: media-us.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-001e-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-us.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇺🇸 США #4 ⚡"
+  type: vless
+  server: cdn-us.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-001e-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-us.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "🇨🇦 Канада #6 ⚡"
+  type: vless
+  server: media-ca.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-001d-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-ca.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇨🇦 Канада #5 ⚡"
+  type: vless
+  server: cdn-ca.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-001d-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-ca.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇨🇦 Канада #7 ⚡"
+  type: vless
+  server: ingest-yto.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-yto.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇫🇷 Франция #9"
+  type: vless
+  server: 194.122.84.75
+  port: 54489
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: par2.velravio.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SkyzgjIEbc31CI8T9YW4K0h2YXbVi0uSdWRAPDs9qV8
+    short-id: fe169e993e6a9c98
+- name: "🇫🇷 Франция #10"
+  type: vless
+  server: 194.122.84.74
+  port: 54303
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: par.velravio.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: QkknHpKzKW3L_ZMeW0llPWkZsXDj1OCAUw2NBvaK4Ro
+    short-id: 682475a4c5c3ffc5
+- name: "🇫🇷 Франция #12 ⚡"
+  type: vless
+  server: media-fr.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-000c-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-fr.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇫🇷 Франция #11 ⚡"
+  type: vless
+  server: cdn-fr.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-000c-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-fr.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇫🇷 Франция #13 ⚡"
+  type: vless
+  server: ingest-par.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-par.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇷🇺 Москва #13 ⚡"
+  type: vless
+  server: media-ru.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0010-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-ru.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇷🇺 Москва #12 ⚡"
+  type: vless
+  server: cdn-ru.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0010-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-ru.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇷🇺 Москва #14 ⚡"
+  type: vless
+  server: ingest-mow.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-mow.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇵🇱 Польша #18"
+  type: vless
+  server: 130.78.31.150
+  port: 49672
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: waw.velravio.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JC9E9xTViNmlsMtF_u4CJyCXbzxwyAkECgSEq-n4Eg0
+    short-id: c4dfb48f4488682a
+- name: "🇵🇱 Польша #22 ⚡"
+  type: vless
+  server: media-pl.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0004-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-pl.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇵🇱 Польша #20 ⚡"
+  type: vless
+  server: cdn-pl.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0004-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-pl.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇵🇱 Польша #23 ⚡"
+  type: vless
+  server: ingest-waw.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-waw.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇪🇪 Эстония #18 ⚡"
+  type: vless
+  server: media-ee.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0002-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-ee.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇪🇪 Эстония #16 ⚡"
+  type: vless
+  server: cdn-ee.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0002-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-ee.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇪🇪 Эстония #19 ⚡"
+  type: vless
+  server: ingest-tll.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-tll.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇩🇪 Германия #32 ⚡"
+  type: vless
+  server: cdn-de.pixlora.org
+  port: 58383
+  uuid: a9ea61db-efad-0009-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-de.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "🇩🇪 Германия #33"
+  type: vless
+  server: 31.76.111.104
+  port: 54433
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-3f8237.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 4fNiFDXckrG0uYSw5V-x-YGmZh-dkRKzeFLcEKUeGWc
+    short-id: dca98755beae96bb
+- name: "🇩🇪 Германия #30 ⚡"
+  type: vless
+  server: 152.234.250.65
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-fra.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇩🇪 Германия #19"
+  type: vless
+  server: 201.8.89.126
+  port: 41926
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: fra3.lunwerk.de
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: RewhgyZ8FC3ofWv_YEomM3XUhsl3AfMxsmrpY2DA6C4
+    short-id: 65ad5e07040c5f9b
+- name: "🇩🇪 Германия #22"
+  type: vless
+  server: 217.60.179.138
+  port: 54334
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: fra5.lunwerk.de
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 51XmrDfwxR68TPOkDcUOpxQ42ord67iCx0lQMbXlNEA
+    short-id: 1e743c114eaf0646
+- name: "🇩🇪 Германия #34 ⚡"
+  type: vless
+  server: media-de.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0009-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-de.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇩🇪 Германия #29 ⚡"
+  type: vless
+  server: cdn-de.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0009-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-de.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "🇫🇮 Финляндия #27 ⚡"
+  type: vless
+  server: cdn-fi.pixlora.org
+  port: 58383
+  uuid: a9ea61db-efad-0001-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-fi.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "🇫🇮 Финляндия #28 ⚡"
+  type: vless
+  server: media-fi.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0001-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-fi.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇫🇮 Финляндия #26 ⚡"
+  type: vless
+  server: cdn-fi.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0001-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-fi.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇫🇮 Финляндия #29 ⚡"
+  type: vless
+  server: ingest-hel.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-hel.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "🇳🇱 Нидерланды #26 ⚡"
+  type: vless
+  server: cdn-nl.pixlora.org
+  port: 58383
+  uuid: a9ea61db-efad-000a-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-nl.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "★ 🇳🇱 Нидерланды #27 ⚡"
+  type: vless
+  server: 31.76.109.36
+  port: 53748
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: edge-c6ce1f.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: YobVC2cTJKBxtWuU_PyZhPhWY_XeFivon5lnaGGr0EM
+    short-id: 0ceb98d3df06da11
+- name: "🇳🇱 Нидерланды #21"
+  type: vless
+  server: 2.27.106.89
+  port: 43732
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: node-1ede94.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: u67Uzkec73ucHBgOOFjj6z3dACU69x1YbuF8bV1Xfhw
+    short-id: 4b00e532b27cf89d
+- name: "🇳🇱 Нидерланды #22 ⚡"
+  type: vless
+  server: 130.78.30.234
+  port: 44826
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ams.heldivo.nl
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 5H7GYN6pH1liljAdy0UI9ZvjTWbCqjq-nPS_llGRiDg
+    short-id: bfd6bd609aa8d333
+- name: "🇳🇱 Нидерланды #19"
+  type: vless
+  server: 2.27.106.87
+  port: 52940
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: r-204da3.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: pEMjXveKQw0hSBZrSi3-MujufIVbEUl3zvhg3K1hFG4
+    short-id: 142669ab79ec3cb4
+- name: "★ 🇳🇱 Нидерланды #25 ⚡"
+  type: vless
+  server: cdn-nl.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-000a-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-nl.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "🇳🇱 Нидерланды #20"
+  type: vless
+  server: 2.27.106.85
+  port: 57098
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cache-5e6c39.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 2WvwR3CdvkS1RDtbG6L6glh70n5ahdqvemJRVrzTbEc
+    short-id: be95d22232a7f95c
+- name: "🇳🇱 Нидерланды #28 ⚡"
+  type: vless
+  server: media-nl.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-000a-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: media-nl.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
+- name: "★ 🇳🇱 Нидерланды #29 ⚡"
+  type: vless
+  server: ingest-ams.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-ams.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "★ 🇬🇧 Британия #6 ⚡"
+  type: vless
+  server: 109.176.229.205
+  port: 55594
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: mx-84c5cd.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: QBi7R2hjStEpGSPW87NJnMERKAFd9rmoSNBuRFTQxTs
+    short-id: fdb75e804acf0612
+- name: "🇩🇪 Германия #20"
+  type: vless
+  server: 201.8.89.125
+  port: 44804
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: fra1.lunwerk.de
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 7eOAdmziz5xWQv0TE42ZJ4bWn_u3S1_WeWBe24bN5kQ
+    short-id: ea39f6b0e9f32853
+- name: "🇳🇱 Нидерланды #22"
+  type: vless
+  server: 2.27.106.86
+  port: 57168
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-a7cd5a.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: y52KMxaIrt5onAjykzIYcDeesAMSVoXIjLjUk0F1BCU
+    short-id: b46e988d93350b0a
+- name: "uni-pl2"
+  type: vless
+  server: 45.142.212.5
+  port: 8443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: r-b5f92d.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fprAi0x1a-xmlUlI79aOLLEmiKnGJhk3sqcgfZ0YbAA
+    short-id: 877cf2b4b108f847
 - name: "🌎 Универсальный №1"
   type: ss
   server: max.ru
@@ -74,7 +1685,7 @@ proxies:
   cipher: "chacha20-ietf-poly1305"
   password: "nnnL62BJDvKvFxy98waEY220YsaVd2fy"
   udp: true
-- name: "🇪🇺 Европа [АВТОВЫБОР ⭐]"
+- name: "🇪🇺 Европа [АВТОВЫБОР ⭐] (2)"
   type: ss
   server: max.ru
   port: 1234
@@ -111,14 +1722,142 @@ proxies:
   udp: true
 
 proxy-groups:
+- name: "AUTO"
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  proxies:
+  - "🇨🇿 Чехия #4 ⚡"
+  - "uni-pl2"
+  - "★ 🇨🇿 Чехия ⚡"
+  - "★ 🇨🇿 Чехия #5 ⚡"
+  - "🇷🇴 Румыния #6 ⚡"
+  - "★ 🇷🇴 Румыния ⚡"
+  - "★ 🇷🇴 Румыния #7 ⚡"
+  - "🇹🇷 Турция #5 ⚡"
+  - "★ 🇹🇷 Турция ⚡"
+  - "★ 🇹🇷 Турция #6 ⚡"
+  - "🇮🇳 Индия #3 ⚡"
+  - "★ 🇮🇳 Индия ⚡"
+  - "★ 🇮🇳 Индия #4 ⚡"
+  - "🇦🇪 ОАЭ #2 ⚡"
+  - "★ 🇦🇪 ОАЭ ⚡"
+  - "★ 🇦🇪 ОАЭ #3 ⚡"
+  - "🇪🇬 Египет #2 ⚡"
+  - "★ 🇪🇬 Египет ⚡"
+  - "★ 🇪🇬 Египет #3 ⚡"
+  - "🇧🇷 Бразилия #2 ⚡"
+  - "★ 🇧🇷 Бразилия ⚡"
+  - "★ 🇧🇷 Бразилия #3 ⚡"
+  - "🇦🇷 Аргентина #2 ⚡"
+  - "★ 🇦🇷 Аргентина ⚡"
+  - "★ 🇦🇷 Аргентина #3 ⚡"
+  - "🇰🇷 Южная Корея #2 ⚡"
+  - "★ 🇰🇷 Южная Корея ⚡"
+  - "★ 🇰🇷 Южная Корея #3 ⚡"
+  - "🇸🇬 Сингапур #3 ⚡"
+  - "★ 🇸🇬 Сингапур ⚡"
+  - "★ 🇸🇬 Сингапур #4 ⚡"
+  - "🇹🇭 Таиланд #2 ⚡"
+  - "★ 🇹🇭 Таиланд ⚡"
+  - "★ 🇹🇭 Таиланд #3 ⚡"
+  - "🇮🇩 Индонезия #2 ⚡"
+  - "★ 🇮🇩 Индонезия ⚡"
+  - "★ 🇮🇩 Индонезия #3 ⚡"
+  - "🇦🇺 Австралия #2 ⚡"
+  - "★ 🇦🇺 Австралия ⚡"
+  - "★ 🇦🇺 Австралия #3 ⚡"
+  - "🇰🇿 Казахстан #2 ⚡"
+  - "★ 🇰🇿 Казахстан ⚡"
+  - "★ 🇰🇿 Казахстан #3 ⚡"
+  - "🇧🇾 Беларусь #2 ⚡"
+  - "★ 🇧🇾 Беларусь ⚡"
+  - "★ 🇧🇾 Беларусь #3 ⚡"
+  - "🇯🇵 Япония #3 ⚡"
+  - "★ 🇯🇵 Япония #2 ⚡"
+  - "★ 🇯🇵 Япония #4 ⚡"
+  - "★ 🇲🇭 Маршалловы Острова #1 ⚡"
+  - "🇸🇪 Швеция #4 ⚡"
+  - "★ 🇸🇪 Швеция #3 ⚡"
+  - "★ 🇸🇪 Швеция #5 ⚡"
+  - "🇪🇸 Испания #3 ⚡"
+  - "★ 🇪🇸 Испания #2 ⚡"
+  - "★ 🇪🇸 Испания #4 ⚡"
+  - "🇨🇭 Швейцария #3 ⚡"
+  - "★ 🇨🇭 Швейцария #2 ⚡"
+  - "★ 🇨🇭 Швейцария #4 ⚡"
+  - "🇬🇧 Британия #8 ⚡"
+  - "★ 🇬🇧 Британия #7 ⚡"
+  - "★ 🇬🇧 Британия #9 ⚡"
+  - "🇮🇹 Италия #5 ⚡"
+  - "★ 🇮🇹 Италия #4 ⚡"
+  - "★ 🇮🇹 Италия #6 ⚡"
+  - "🇭🇰 Гонконг #7 ⚡"
+  - "★ 🇭🇰 Гонконг #6 ⚡"
+  - "★ 🇭🇰 Гонконг #8 ⚡"
+  - "🇺🇸 США #5 ⚡"
+  - "🇺🇸 США #3"
+  - "🇺🇸 США #6 ⚡"
+  - "★ 🇺🇸 США #4 ⚡"
+  - "🇨🇦 Канада #6 ⚡"
+  - "★ 🇨🇦 Канада #5 ⚡"
+  - "★ 🇨🇦 Канада #7 ⚡"
+  - "🇫🇷 Франция #9"
+  - "🇫🇷 Франция #10"
+  - "🇫🇷 Франция #12 ⚡"
+  - "★ 🇫🇷 Франция #11 ⚡"
+  - "★ 🇫🇷 Франция #13 ⚡"
+  - "🇷🇺 Москва #13 ⚡"
+  - "★ 🇷🇺 Москва #12 ⚡"
+  - "★ 🇷🇺 Москва #14 ⚡"
+  - "🇪🇺 Европа [АВТОВЫБОР ⭐]"
+  - "🇵🇱 Польша #18"
+  - "🇵🇱 Польша #22 ⚡"
+  - "★ 🇵🇱 Польша #20 ⚡"
+  - "★ 🇵🇱 Польша #23 ⚡"
+  - "🇪🇪 Эстония #18 ⚡"
+  - "★ 🇪🇪 Эстония #16 ⚡"
+  - "★ 🇪🇪 Эстония #19 ⚡"
+  - "🇩🇪 Германия #32 ⚡"
+  - "🇩🇪 Германия #33"
+  - "🇩🇪 Германия #30 ⚡"
+  - "🇩🇪 Германия #19"
+  - "🇩🇪 Германия #22"
+  - "🇩🇪 Германия #34 ⚡"
+  - "★ 🇩🇪 Германия #29 ⚡"
+  - "🇫🇮 Финляндия #27 ⚡"
+  - "🇫🇮 Финляндия #28 ⚡"
+  - "★ 🇫🇮 Финляндия #26 ⚡"
+  - "★ 🇫🇮 Финляндия #29 ⚡"
+  - "🇳🇱 Нидерланды #26 ⚡"
+  - "★ 🇳🇱 Нидерланды #27 ⚡"
+  - "🇳🇱 Нидерланды #21"
+  - "🇳🇱 Нидерланды #22 ⚡"
+  - "🇳🇱 Нидерланды #19"
+  - "★ 🇳🇱 Нидерланды #25 ⚡"
+  - "🇳🇱 Нидерланды #20"
+  - "🇳🇱 Нидерланды #28 ⚡"
+  - "★ 🇳🇱 Нидерланды #29 ⚡"
+  - "★ 🇬🇧 Британия #6 ⚡"
+  - "🇩🇪 Германия #20"
+  - "🇳🇱 Нидерланды #22"
 - name: "SELECT"
   type: select
   proxies:
+  - "AUTO"
   - "DIRECT"
 
 rules:
+- DOMAIN,entry-check.dobry.monster,SELECT
+- DOMAIN,entry-check.vless.monster,SELECT
+- DOMAIN,cp.cloudflare.com,SELECT
+- DOMAIN,connectivitycheck.gstatic.com,SELECT
+- DOMAIN,connectivitycheck.android.com,SELECT
 - DOMAIN-SUFFIX,azmov.ru,SELECT
 - DOMAIN-SUFFIX,azmov.site,SELECT
+- IP-CIDR,::/0,REJECT,no-resolve
 - GEOIP,private,DIRECT,no-resolve
 - DOMAIN-SUFFIX,mtalk.google.com,DIRECT
 - DOMAIN-SUFFIX,push.apple.com,DIRECT

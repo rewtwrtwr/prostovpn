@@ -1,10 +1,10 @@
 # dobro-vpn-variant-11.yaml — Clash/Mihomo config for ONE routing variant, do not edit manually
-# variant 11/15 | elements: 1 | xray rules: 9 -> clash rules: 188
+# variant 11/15 | elements: 1 | xray rules: 15 -> clash rules: 256
 # nodes in this variant: 🇪🇺 Европа [АВТОВЫБОР ⭐]
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-11-29T22:54:22Z
-# proxies: 21 | groups: 2 | rules: 189 | dns policy: 0
+# updated: 2026-12-28T21:11:10Z
+# proxies: 18 | groups: 2 | rules: 257 | dns policy: 0
 
 port: 7890
 socks-port: 7891
@@ -27,76 +27,6 @@ dns:
 proxies:
 - name: "🇪🇺 Европа [АВТОВЫБОР ⭐]"
   type: vless
-  server: 179.254.109.142
-  port: 443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: r-se2.vless.site
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: NvR81zPpWlKZtxg86sp4mC9iVlyidq0v_rkgpSqjc1s
-    short-id: 073511c72071352f
-- name: "🇳🇱 Нидерланды #26 ⚡"
-  type: vless
-  server: cdn-nl.pixlora.org
-  port: 58383
-  uuid: a9ea61db-efad-000a-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: cdn-nl.pixlora.org
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
-    short-id: dcb80b2936e64257
-- name: "🇳🇱 Нидерланды #3 ⚡"
-  type: vless
-  server: 2.27.71.193
-  port: 443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: srv-0afdb2.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: QRuOFxxZFmXdLOPXTMzfsgid6vhvHYUD_ICParI41WM
-    short-id: 7971f1b94378fc12
-- name: "🇪🇪 Эстония #5 ⚡"
-  type: vless
-  server: 31.56.187.246
-  port: 8765
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: static-1c41bd.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: dzc73376TXGhzhfPgBCYEHzUp2-cBSdCK2wgPuWNFFI
-    short-id: 6a7bd2
-- name: "🇳🇱 Нидерланды #2 ⚡"
-  type: vless
-  server: 179.254.111.108
-  port: 443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: r-nl3.vless.site
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: NGDCTIEMyA3Rst1SCpR46MhRV1bhmjW6MaMfdSFYS08
-    short-id: e32dccf378691ace
-- name: "🇵🇱 Польша #21 ⚡"
-  type: vless
   server: cdn-pl.pixlora.org
   port: 58383
   uuid: a9ea61db-efad-0004-8ce8-4ebe138ca496
@@ -104,6 +34,34 @@ proxies:
   network: tcp
   tls: true
   servername: cdn-pl.pixlora.org
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
+    short-id: dcb80b2936e64257
+- name: "🇨🇦 Канада #2"
+  type: vless
+  server: 179.255.184.27
+  port: 8443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: node-280d5d.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: euxdU384x5_UddyM6UE4RpVRsl9Z2xFhQ-mE1ydzhnQ
+    short-id: cc838404c247aa9a
+- name: "🇩🇪 Германия #32 ⚡"
+  type: vless
+  server: cdn-de.pixlora.org
+  port: 58383
+  uuid: a9ea61db-efad-0009-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-de.pixlora.org
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
@@ -123,34 +81,34 @@ proxies:
   reality-opts:
     public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
     short-id: dcb80b2936e64257
-- name: "🇫🇮 Финляндия #3"
+- name: "🇳🇱 Нидерланды #26 ⚡"
   type: vless
-  server: 31.77.202.170
-  port: 8765
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: mx-781a5b.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: AyPAMP8XIRtRIagJuk5eA0AFyvZbkqrRRdMEDsD_mkQ
-    short-id: 62da72fb
-- name: "🇩🇪 Германия #32 ⚡"
-  type: vless
-  server: cdn-de.pixlora.org
+  server: cdn-nl.pixlora.org
   port: 58383
-  uuid: a9ea61db-efad-0009-8ce8-4ebe138ca496
+  uuid: a9ea61db-efad-000a-8ce8-4ebe138ca496
   udp: true
   network: tcp
   tls: true
-  servername: cdn-de.pixlora.org
+  servername: cdn-nl.pixlora.org
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
     public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
     short-id: dcb80b2936e64257
+- name: "uni-pl2"
+  type: vless
+  server: 45.142.212.5
+  port: 8443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: r-b5f92d.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fprAi0x1a-xmlUlI79aOLLEmiKnGJhk3sqcgfZ0YbAA
+    short-id: 877cf2b4b108f847
 - name: "🌎 Универсальный №1"
   type: ss
   server: max.ru
@@ -245,14 +203,11 @@ proxy-groups:
   lazy: true
   proxies:
   - "🇪🇺 Европа [АВТОВЫБОР ⭐]"
-  - "🇳🇱 Нидерланды #26 ⚡"
-  - "🇳🇱 Нидерланды #3 ⚡"
-  - "🇪🇪 Эстония #5 ⚡"
-  - "🇳🇱 Нидерланды #2 ⚡"
-  - "🇵🇱 Польша #21 ⚡"
-  - "🇫🇮 Финляндия #27 ⚡"
-  - "🇫🇮 Финляндия #3"
   - "🇩🇪 Германия #32 ⚡"
+  - "🇫🇮 Финляндия #27 ⚡"
+  - "🇳🇱 Нидерланды #26 ⚡"
+  - "uni-pl2"
+  - "🇨🇦 Канада #2"
 - name: "SELECT"
   type: select
   proxies:
@@ -260,6 +215,11 @@ proxy-groups:
   - "DIRECT"
 
 rules:
+- DOMAIN,entry-check.dobry.monster,SELECT
+- DOMAIN,entry-check.vless.monster,SELECT
+- DOMAIN,cp.cloudflare.com,SELECT
+- DOMAIN,connectivitycheck.gstatic.com,SELECT
+- DOMAIN,connectivitycheck.android.com,SELECT
 - DOMAIN-SUFFIX,azmov.ru,SELECT
 - DOMAIN-SUFFIX,azmov.site,SELECT
 - IP-CIDR,::/0,REJECT,no-resolve
@@ -271,6 +231,69 @@ rules:
 - DOMAIN-SUFFIX,notion-static.com,SELECT
 - DOMAIN,prod-files-secure.s3.us-west-2.amazonaws.com,SELECT
 - GEOIP,private,DIRECT,no-resolve
+- DOMAIN-SUFFIX,gemini.google.com,SELECT
+- DOMAIN-SUFFIX,gemini.google,SELECT
+- DOMAIN-SUFFIX,bard.google.com,SELECT
+- DOMAIN-SUFFIX,gemini.gstatic.com,SELECT
+- DOMAIN-SUFFIX,gemini.googleapis.com,SELECT
+- DOMAIN-SUFFIX,geminiweb-pa.clients.google.com,SELECT
+- DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,SELECT
+- DOMAIN-SUFFIX,geminiweb-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,appsgenaiserver-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,appsgenaiserver-pa.clients.google.com,SELECT
+- DOMAIN-SUFFIX,appsgenaiserver-pa.clients6.google.com,SELECT
+- DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,geller-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,generativelanguage.googleapis.com,SELECT
+- DOMAIN-SUFFIX,generativeai.google,SELECT
+- DOMAIN-SUFFIX,gemini.google.com,SELECT
+- DOMAIN-SUFFIX,gemini.google,SELECT
+- DOMAIN-SUFFIX,bard.google.com,SELECT
+- DOMAIN-SUFFIX,gemini.gstatic.com,SELECT
+- DOMAIN-SUFFIX,gemini.googleapis.com,SELECT
+- DOMAIN-SUFFIX,geminiweb-pa.clients.google.com,SELECT
+- DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,SELECT
+- DOMAIN-SUFFIX,geminiweb-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,appsgenaiserver-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,appsgenaiserver-pa.clients.google.com,SELECT
+- DOMAIN-SUFFIX,appsgenaiserver-pa.clients6.google.com,SELECT
+- DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,geller-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,generativelanguage.googleapis.com,SELECT
+- DOMAIN-SUFFIX,generativeai.google,SELECT
+- DOMAIN-SUFFIX,antigravity.google,SELECT
+- DOMAIN-SUFFIX,antigravity.google.com,SELECT
+- DOMAIN-SUFFIX,antigravity-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,antigravity.googleapis.com,SELECT
+- DOMAIN-SUFFIX,antigravity-unleash.goog,SELECT
+- DOMAIN-SUFFIX,cloudcode-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,daily-cloudcode-pa.sandbox.googleapis.com,SELECT
+- DOMAIN-SUFFIX,autopush-cloudcode-pa.sandbox.googleapis.com,SELECT
+- DOMAIN-SUFFIX,aicode.googleapis.com,SELECT
+- DOMAIN-SUFFIX,cloudaicompanion.googleapis.com,SELECT
+- DOMAIN-SUFFIX,geminicodeassist.googleapis.com,SELECT
+- DOMAIN-SUFFIX,businessaicode.googleapis.com,SELECT
+- DOMAIN-SUFFIX,businessaicode.us.rep.googleapis.com,SELECT
+- DOMAIN-SUFFIX,businessaicode.eu.rep.googleapis.com,SELECT
+- DOMAIN-SUFFIX,businessaicode.mtls.googleapis.com,SELECT
+- DOMAIN-SUFFIX,aiplatform.googleapis.com,SELECT
+- DOMAIN-SUFFIX,aiplatform.us.rep.googleapis.com,SELECT
+- DOMAIN-SUFFIX,aiplatform.eu.rep.googleapis.com,SELECT
+- DOMAIN-SUFFIX,aiplatform.mtls.googleapis.com,SELECT
+- DOMAIN-SUFFIX,discoveryengine.googleapis.com,SELECT
+- DOMAIN-SUFFIX,us-discoveryengine.googleapis.com,SELECT
+- DOMAIN-SUFFIX,eu-discoveryengine.googleapis.com,SELECT
+- DOMAIN-SUFFIX,discoveryengine.mtls.googleapis.com,SELECT
+- DOMAIN-SUFFIX,us-discoveryengine.mtls.googleapis.com,SELECT
+- DOMAIN-SUFFIX,eu-discoveryengine.mtls.googleapis.com,SELECT
+- DOMAIN-SUFFIX,aistudio.google.com,SELECT
+- DOMAIN-SUFFIX,ai.studio,SELECT
+- DOMAIN-SUFFIX,ai.google.dev,SELECT
+- DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,SELECT
+- DOMAIN-SUFFIX,makersuite.google.com,SELECT
 - DOMAIN-SUFFIX,max.ru,DIRECT
 - DOMAIN-SUFFIX,2gis.ru,DIRECT
 - DOMAIN-SUFFIX,2gis.com,DIRECT

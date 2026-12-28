@@ -1,10 +1,10 @@
 # dobro-vpn-variant-02.yaml — Clash/Mihomo config for ONE routing variant, do not edit manually
-# variant 2/15 | elements: 46 | xray rules: 10 -> clash rules: 267
-# nodes in this variant: ★ 🇩🇪 Германия #14 ⚡, ★ 🇪🇪 Эстония #7 ⚡, ★ 🇫🇮 Финляндия #15, ★ 🇫🇮 Финляндия #16, ★ 🇫🇮 Финляндия #17, ★ 🇫🇮 Финляндия #19 ⚡, ★ 🇯🇵 Япония ⚡, ★ 🇳🇱 Нидерланды #9 ...
+# variant 2/15 | elements: 15 | xray rules: 13 -> clash rules: 248
+# nodes in this variant: ★ 🇩🇪 Германия #14, ★ 🇪🇪 Эстония #6, ★ 🇪🇪 Эстония #7 ⚡, ★ 🇵🇱 Польша #8, ★ 🇵🇱 Польша #9 ⚡, 🇨🇦 Канада #2, 🇪🇪 Эстония #10, 🇪🇪 Эстония #11 ...
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-11-29T22:54:22Z
-# proxies: 59 | groups: 3 | rules: 268 | dns policy: 0
+# updated: 2026-12-28T21:11:10Z
+# proxies: 27 | groups: 2 | rules: 249 | dns policy: 0
 
 port: 7890
 socks-port: 7891
@@ -25,20 +25,6 @@ dns:
     - 8.8.4.4
 
 proxies:
-- name: "🇪🇺 Европа [АВТОВЫБОР ⭐]"
-  type: vless
-  server: 179.254.109.142
-  port: 443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: r-se2.vless.site
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: NvR81zPpWlKZtxg86sp4mC9iVlyidq0v_rkgpSqjc1s
-    short-id: 073511c72071352f
 - name: "🤖 Нейросети 🇬🇧 Британия"
   type: vless
   server: 170.168.27.9
@@ -53,203 +39,7 @@ proxies:
   reality-opts:
     public-key: ItEAtyB5d6FqBDHheffz1uIVzSmqDxGJw9c5iqunKh4
     short-id: 7e572921494d6745
-- name: "★ 🤖 Нейросети 🇫🇮 Финляндия"
-  type: vless
-  server: 191.217.252.164
-  port: 443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: mx-fip1.vless.site
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: voOZAVZUOnja8sGdgOx3w_N9rVSP0D1F2Hqv2M3OQ38
-    short-id: 5aa7f7a3d12111b9
-- name: "🤖 Нейросети 🇳🇱 Нидерланды"
-  type: vless
-  server: cache-d8a529.dobry.monster
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: cache-d8a529.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: icMT3HmBcUeGk8qZEDYy8yUaEx9kyb33RvubUzZHe24
-    short-id: 41dad7aecb8f7a96
-- name: "🤖 Нейросети 🇫🇷 Франция"
-  type: vless
-  server: static-147efd.dobry.monster
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: static-147efd.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: cD5o2nmPHb4HeIDQRMKEys6jQFlG8mWtqYwfkBnrRXY
-    short-id: 73b702c0aefdb2f3
-- name: "★ 🇦🇺 Австралия ⚡"
-  type: vless
-  server: cdn-au.pixlora.org
-  port: 443
-  uuid: a9ea61db-efad-001c-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: cdn-au.pixlora.org
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
-    short-id: dcb80b2936e64257
-- name: "🇪🇸 Испания ⚡"
-  type: vless
-  server: 179.255.189.65
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: cache-12d410.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: odLpX_cLGNemTANQ0e2OA7xzrb25zmGVD82a4aiL1UY
-    short-id: cadd3ac9087bd465
-- name: "🇮🇱 Израиль ⚡"
-  type: vless
-  server: 170.168.12.48
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: gw-2806d2.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: IlFILvjY6CfrX07XU9VJB5RZOCFGmIdsi4HIGNMV20I
-    short-id: 84d8119335f155b5
-- name: "★ 🇯🇵 Япония ⚡"
-  type: vless
-  server: 31.76.91.78
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: mx-74bf09.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: cDC3Whr81RXC-gEH-9A58buHL1iiFeVDOEn3ZOIkUnc
-    short-id: 3432ef6a6c821d95
-- name: "🇭🇰 Гонконг #2"
-  type: vless
-  server: 85.11.161.33
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: mx-2372c3.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: H4PmdY0ne8oJz8aSYYMmbwWaPv60SOJGKvfAkndaWCc
-    short-id: c777b184dac4bb88
-- name: "🇧🇬 Болгария #1 ⚡"
-  type: vless
-  server: 170.168.43.52
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: gw-6bc2fe.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: Byx9FxICwfLXVLQEK7nq4FAPmbHcotEQ__3UC_nZaV8
-    short-id: 6adca5b7d63c8c95
-- name: "🇧🇬 Болгария #2 ⚡"
-  type: vless
-  server: 170.168.43.54
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: srv-b2ad02.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: Ji1gUzHsBk2FGgkX8hHvhKI9lK6jB7L2I29D4cfo4TY
-    short-id: ae820452de689316
-- name: "🇮🇹 Италия #1 ⚡"
-  type: vless
-  server: 179.255.190.30
-  port: 2087
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: mx-f763e0.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 0oHuU4mx1Uw3_lF7QZXYfwPMbuStgMRk2tk7VpCc_js
-    short-id: 6f75347fbc948997
-- name: "🇮🇹 Италия #2 ⚡"
-  type: vless
-  server: 179.255.190.30
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: mx-f763e0.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 0oHuU4mx1Uw3_lF7QZXYfwPMbuStgMRk2tk7VpCc_js
-    short-id: 6f75347fbc948997
-- name: "🇪🇪 Эстония #2 ⚡"
-  type: vless
-  server: 95.85.249.199
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: edge-d44924.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: lLYa5X7c1z2ohksMD9D1AQolB-QdKdoRc7Ki9Mgqpwo
-    short-id: fb70848a3d2ec812
-- name: "🇨🇦 Канада #1 ⚡"
-  type: vless
-  server: 179.255.184.6
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: r-5ae081.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: o54iCVqW9l9D7Hz9cFaysT-hon633BI8jJicRBSxNC4
-    short-id: 1e5dea3ae3cd72cb
-- name: "🇨🇦 Канада #2 ⚡"
+- name: "🇨🇦 Канада #2"
   type: vless
   server: 179.255.184.27
   port: 8443
@@ -263,202 +53,6 @@ proxies:
   reality-opts:
     public-key: euxdU384x5_UddyM6UE4RpVRsl9Z2xFhQ-mE1ydzhnQ
     short-id: cc838404c247aa9a
-- name: "🇨🇦 Канада #3 ⚡"
-  type: vless
-  server: 179.255.184.76
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: pop-9c0838.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 3ZG8R_gveP3LZ1QVVXobdtiSXeib3EyFbflpQve9fwc
-    short-id: 44831c5468e15724
-- name: "★ 🇪🇪 Эстония #7 ⚡"
-  type: vless
-  server: 87.121.86.218
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: edge-2f8ab1.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: dE9TonPwSK6_hHMUAHCPm1nSMLPCuKCtc0S27xdr7gs
-    short-id: c79104a63c8a347e
-- name: "🇫🇷 Франция #1 ⚡"
-  type: vless
-  server: 179.255.188.77
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: cdn-e1b76d.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: x9JDUarmsyffBP0mIXAQbcW27e1CAgAiUceJatHqaAY
-    short-id: d2a2456b5e5003ec
-- name: "🇫🇷 Франция #4"
-  type: vless
-  server: 179.255.188.216
-  port: 443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: srv-2ac9c3.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: y_61gcLdzaDjwVxW2pD0dNGf_xOW2inn9ZSEM1kM3k8
-    short-id: 2546f5bc6332bf5f
-- name: "🇳🇱 Нидерланды #3 ⚡"
-  type: vless
-  server: 2.27.71.193
-  port: 443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: srv-0afdb2.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: QRuOFxxZFmXdLOPXTMzfsgid6vhvHYUD_ICParI41WM
-    short-id: 7971f1b94378fc12
-- name: "🇪🇪 Эстония #3 ⚡"
-  type: vless
-  server: 31.56.187.246
-  port: 2087
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: static-1c41bd.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: C-hxC8eJRXEuP7EbLXbRMm39daqlWWHzXABSOtB7ni8
-    short-id: 6c7ed756289fb2ce
-- name: "🇪🇪 Эстония #4 ⚡"
-  type: vless
-  server: 31.56.187.246
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: static-1c41bd.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: C-hxC8eJRXEuP7EbLXbRMm39daqlWWHzXABSOtB7ni8
-    short-id: ff964ccded84289c
-- name: "🇪🇪 Эстония #5 ⚡"
-  type: vless
-  server: 31.56.187.246
-  port: 8765
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: static-1c41bd.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: dzc73376TXGhzhfPgBCYEHzUp2-cBSdCK2wgPuWNFFI
-    short-id: 6a7bd2
-- name: "🇳🇱 Нидерланды #2 ⚡"
-  type: vless
-  server: 179.254.111.108
-  port: 443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: r-nl3.vless.site
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: NGDCTIEMyA3Rst1SCpR46MhRV1bhmjW6MaMfdSFYS08
-    short-id: e32dccf378691ace
-- name: "🇳🇱 Нидерланды #4 ⚡"
-  type: vless
-  server: 2.27.71.194
-  port: 443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: srv-0afdb2.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: S3zn118rmcRfotaeT2i_Gf0uW8E231lOSiGmPb0ouA0
-    short-id: 63ef3324292c9ed8
-- name: "🇳🇱 Нидерланды #5 ⚡"
-  type: vless
-  server: 2.27.71.195
-  port: 443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: srv-0afdb2.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: ZEIY6jzjzIao_7tmt4wUZWjgG6vwfDXWR4RcKS8hWE4
-    short-id: ae90d24251ff1d56
-- name: "🇳🇱 Нидерланды #10"
-  type: vless
-  server: mx-c0c196.dobry.monster
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: mx-c0c196.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: hFgbu-PJVozuCNTH0Zi2Y1miGM_h4iARdG0pF6oNnVQ
-    short-id: 2c7abc289da4cdbd
-- name: "🇵🇱 Польша #1 ⚡"
-  type: vless
-  server: 144.31.171.184
-  port: 8790
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: r-543755.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 7CoUJmcf0p9g3zBA51YqBVHz5rCHiwAKEBDkhHlEhlY
-    short-id: c3e05cb047b55d62
-- name: "★ 🇳🇱 Нидерланды #9"
-  type: vless
-  server: 150.251.143.169
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: ehv1.heldivo.nl
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: dZDkAkEKiT6z-MVKxBcbG6O_FWrDx1lN-8VRWdhsa2Q
-    short-id: 1d75fc0589a76fc1
 - name: "★ 🇵🇱 Польша #8"
   type: vless
   server: 201.58.139.98
@@ -487,90 +81,104 @@ proxies:
   reality-opts:
     public-key: 3NmsXxf03npKbVSqiH-hn6KyUHxGq428jNmz2avOwyY
     short-id: 35fa3a44d63661b0
-- name: "★ 🇵🇱 Польша #10"
+- name: "🇪🇪 Эстония #2 ⚡"
   type: vless
-  server: 31.76.22.87
+  server: 95.85.249.199
   port: 8443
   uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
   udp: true
   network: tcp
   tls: true
-  servername: gw-f51035.dobry.monster
+  servername: edge-d44924.dobry.monster
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: 9GnVkR0ZozjqdYvfRLfEEpcZlGdMks99V8FOmFMXQxU
-    short-id: 7b646bd486849b9c
-- name: "🇫🇮 Финляндия #5 ⚡"
+    public-key: lLYa5X7c1z2ohksMD9D1AQolB-QdKdoRc7Ki9Mgqpwo
+    short-id: fb70848a3d2ec812
+- name: "★ 🇪🇪 Эстония #6"
   type: vless
-  server: 31.77.138.226
+  server: 79.182.64.108
   port: 8443
   uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
   udp: true
   network: tcp
   tls: true
-  servername: static-e78f24.dobry.monster
+  servername: tll6.velravio.com
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: Fcv_6X2M0xGRhWL8ihmcXoh2LzkMhpw0-X_TTJ4m_TY
-    short-id: 3c4482508c1f277e
-- name: "🇫🇮 Финляндия #1"
+    public-key: 5EEJVsaboS0K6mFkGZOQc_oajrf3jDMd998rA2bXIEk
+    short-id: bb14db47c7fe43a2
+- name: "★ 🇪🇪 Эстония #7 ⚡"
   type: vless
-  server: 2.27.32.204
+  server: 95.85.224.186
+  port: 8443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: edge-2f8ab1.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: dE9TonPwSK6_hHMUAHCPm1nSMLPCuKCtc0S27xdr7gs
+    short-id: c79104a63c8a347e
+- name: "🇪🇪 Эстония #10"
+  type: vless
+  server: 132.243.65.1
   port: 2087
   uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
   udp: true
   network: tcp
   tls: true
-  servername: edge-b4f431.vless.monster
+  servername: cache-dbf7a4.dobry.monster
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: MwpKjS0atNf-qHELOkbtp0H3Roy88Wk2qWrnS37PEwo
-    short-id: 278a58d22f21b9bd
-- name: "🇫🇮 Финляндия #2"
+    public-key: n_lkWRO_ZVsgkhT51eMO5r0Z2nBhff5_ArM8eDw_4BA
+    short-id: 633b9b9e8fa7fd82
+- name: "🇪🇪 Эстония #11"
   type: vless
-  server: 2.27.32.204
+  server: cache-dbf7a4.dobry.monster
   port: 8443
   uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
   udp: true
   network: tcp
   tls: true
-  servername: edge-fc9827.dobry.monster
+  servername: cache-dbf7a4.dobry.monster
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: MwpKjS0atNf-qHELOkbtp0H3Roy88Wk2qWrnS37PEwo
-    short-id: 278a58d22f21b9bd
-- name: "★ 🇫🇮 Финляндия #19 ⚡"
+    public-key: n_lkWRO_ZVsgkhT51eMO5r0Z2nBhff5_ArM8eDw_4BA
+    short-id: 633b9b9e8fa7fd82
+- name: "🇪🇪 Эстония #14"
   type: vless
-  server: 38.244.194.135
+  server: 79.182.64.130
   port: 443
   uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
   udp: true
   network: tcp
   tls: true
-  servername: mx-287714.dobry.monster
+  servername: tll5.velravio.com
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: Y62O0xuVJY8P3Xxn8UhpjjJR9BWX7i6v1TDBucjWygw
-    short-id: 47d7e0c97dab564a
-- name: "🇫🇮 Финляндия #3"
+    public-key: YSI5sIzEOZ0VQMKsqTsTvXg5ACdiIXHQF7_YuYejk10
+    short-id: 7e8c81f66e34c9ed
+- name: "★ 🇩🇪 Германия #14"
   type: vless
-  server: 31.77.202.170
-  port: 8765
+  server: 201.8.71.136
+  port: 443
   uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
   udp: true
   network: tcp
   tls: true
-  servername: mx-781a5b.dobry.monster
+  servername: fra7.lunwerk.de
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: AyPAMP8XIRtRIagJuk5eA0AFyvZbkqrRRdMEDsD_mkQ
-    short-id: 62da72fb
+    public-key: gLhyT_7o_AUvFl33hVKMVanTrvMldDrTOpscDVJZ0Hc
+    short-id: 3857e51299bdac3a
 - name: "🇫🇮 Финляндия #9 ⚡"
   type: vless
   server: 109.120.151.245
@@ -601,7 +209,7 @@ proxies:
     short-id: c383d5f77a2d3711
 - name: "🇫🇮 Финляндия #14 ⚡"
   type: vless
-  server: 31.77.248.78
+  server: 78.40.209.205
   port: 443
   uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
   udp: true
@@ -613,76 +221,20 @@ proxies:
   reality-opts:
     public-key: OTgY9B-VpbmEgqBDTHnb8Cyx-ZfIEcvJRWOoWkePqRQ
     short-id: b4122da4ead1c43f
-- name: "★ 🇫🇮 Финляндия #15"
+- name: "uni-pl2"
   type: vless
-  server: 191.217.252.76
+  server: 45.142.212.5
   port: 8443
   uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
   udp: true
   network: tcp
   tls: true
-  servername: cache-e66546.dobry.monster
+  servername: r-b5f92d.dobry.monster
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: lTVGbgkf7mx8FJM5chgtWk3KGOUde7VexmepZU7Hc28
-    short-id: 910067ad36fd15c9
-- name: "★ 🇫🇮 Финляндия #17"
-  type: vless
-  server: 176.125.254.190
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: cdn-ec8359.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JuumwWtGcf-S6o3zXuaknwSuUv7s249E0MsuoOVsdGs
-    short-id: affef404e74b56c8
-- name: "🇩🇪 Германия #1"
-  type: vless
-  server: 150.241.116.91
-  port: 443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: r-4ebcf5.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: ECbd3w4lOTMPU5wn1VuKu2fNI3zz1DbHjPTo-jR5N3A
-    short-id: 9c2d58d5af6e449c
-- name: "🇩🇪 Германия #4 ⚡"
-  type: vless
-  server: 31.59.216.114
-  port: 8443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: r-4bb51c.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: fpOHSPDTYhZ2w3l8XqXO9KQ2oe8q8Vd5Z9lCddhKvEE
-    short-id: fc20796143ec327c
-- name: "★ 🇩🇪 Германия #14 ⚡"
-  type: vless
-  server: 201.8.71.136
-  port: 443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: fra7.lunwerk.de
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: gLhyT_7o_AUvFl33hVKMVanTrvMldDrTOpscDVJZ0Hc
-    short-id: 3857e51299bdac3a
+    public-key: fprAi0x1a-xmlUlI79aOLLEmiKnGJhk3sqcgfZ0YbAA
+    short-id: 877cf2b4b108f847
 - name: "🌎 Универсальный №1"
   type: ss
   server: max.ru
@@ -776,97 +328,37 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - "🇪🇸 Испания ⚡"
-  - "🇳🇱 Нидерланды #2 ⚡"
-  - "🇨🇦 Канада #2 ⚡"
-  - "🇮🇱 Израиль ⚡"
-  - "🇪🇺 Европа [АВТОВЫБОР ⭐]"
   - "🤖 Нейросети 🇬🇧 Британия"
-  - "★ 🇯🇵 Япония ⚡"
-  - "🇭🇰 Гонконг #2"
-  - "🇧🇬 Болгария #1 ⚡"
-  - "🇧🇬 Болгария #2 ⚡"
-  - "🇮🇹 Италия #1 ⚡"
-  - "🇮🇹 Италия #2 ⚡"
-  - "🇪🇪 Эстония #2 ⚡"
-  - "🇨🇦 Канада #1 ⚡"
-  - "🇨🇦 Канада #3 ⚡"
-  - "★ 🇪🇪 Эстония #7 ⚡"
-  - "🇫🇷 Франция #1 ⚡"
-  - "🇫🇷 Франция #4"
-  - "🤖 Нейросети 🇫🇷 Франция"
-  - "🇳🇱 Нидерланды #3 ⚡"
-  - "🇪🇪 Эстония #3 ⚡"
-  - "🇪🇪 Эстония #4 ⚡"
-  - "🇪🇪 Эстония #5 ⚡"
-  - "🇳🇱 Нидерланды #4 ⚡"
-  - "🇳🇱 Нидерланды #5 ⚡"
-  - "🇳🇱 Нидерланды #10"
-  - "🤖 Нейросети 🇳🇱 Нидерланды"
-  - "🇵🇱 Польша #1 ⚡"
-  - "★ 🇳🇱 Нидерланды #9"
+  - "uni-pl2"
+  - "🇨🇦 Канада #2"
   - "★ 🇵🇱 Польша #8"
   - "★ 🇵🇱 Польша #9 ⚡"
-  - "★ 🇵🇱 Польша #10"
-  - "🇫🇮 Финляндия #5 ⚡"
-  - "🇫🇮 Финляндия #1"
-  - "🇫🇮 Финляндия #2"
-  - "★ 🇫🇮 Финляндия #19 ⚡"
-  - "🇫🇮 Финляндия #3"
+  - "🇪🇪 Эстония #2 ⚡"
+  - "★ 🇪🇪 Эстония #6"
+  - "★ 🇪🇪 Эстония #7 ⚡"
+  - "🇪🇪 Эстония #10"
+  - "🇪🇪 Эстония #11"
+  - "🇪🇪 Эстония #14"
+  - "★ 🇩🇪 Германия #14"
   - "🇫🇮 Финляндия #9 ⚡"
   - "🇫🇮 Финляндия #10 ⚡"
   - "🇫🇮 Финляндия #14 ⚡"
-  - "★ 🇫🇮 Финляндия #15"
-  - "★ 🤖 Нейросети 🇫🇮 Финляндия"
-  - "★ 🇫🇮 Финляндия #17"
-  - "🇩🇪 Германия #1"
-  - "🇩🇪 Германия #4 ⚡"
-  - "★ 🇩🇪 Германия #14 ⚡"
 - name: "SELECT"
   type: select
   proxies:
   - "AUTO"
   - "DIRECT"
-- name: "B_GM"
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-  lazy: true
-  proxies:
-  - "🇳🇱 Нидерланды #2 ⚡"
-  - "🇨🇦 Канада #2 ⚡"
-  - "★ 🇦🇺 Австралия ⚡"
 
 rules:
+- DOMAIN,entry-check.dobry.monster,SELECT
+- DOMAIN,entry-check.vless.monster,SELECT
+- DOMAIN,cp.cloudflare.com,SELECT
+- DOMAIN,connectivitycheck.gstatic.com,SELECT
+- DOMAIN,connectivitycheck.android.com,SELECT
 - DOMAIN-SUFFIX,azmov.ru,SELECT
 - DOMAIN-SUFFIX,azmov.site,SELECT
 - IP-CIDR,::/0,REJECT,no-resolve
 - GEOIP,private,DIRECT,no-resolve
-- DOMAIN-SUFFIX,gemini.google.com,B_GM
-- DOMAIN-SUFFIX,gemini.google,B_GM
-- DOMAIN-SUFFIX,bard.google.com,B_GM
-- DOMAIN-SUFFIX,generativelanguage.googleapis.com,B_GM
-- DOMAIN-SUFFIX,aistudio.google.com,B_GM
-- DOMAIN-SUFFIX,ai.google.dev,B_GM
-- DOMAIN-SUFFIX,ai.studio,B_GM
-- DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,B_GM
-- DOMAIN-SUFFIX,makersuite.google.com,B_GM
-- DOMAIN-SUFFIX,notebooklm.google.com,B_GM
-- DOMAIN-SUFFIX,notebooklm.google,B_GM
-- DOMAIN-SUFFIX,notebook.google.com,B_GM
-- DOMAIN-SUFFIX,notebook.google,B_GM
-- DOMAIN-SUFFIX,notebooklm-pa.googleapis.com,B_GM
-- DOMAIN-SUFFIX,notebooklm.googleapis.com,B_GM
-- DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com,B_GM
-- DOMAIN-SUFFIX,geller-pa.googleapis.com,B_GM
-- DOMAIN-SUFFIX,appsgenaiserver-pa.googleapis.com,B_GM
-- DOMAIN-SUFFIX,appsgenaiserver-pa.clients.google.com,B_GM
-- DOMAIN-SUFFIX,appsgenaiserver-pa.clients6.google.com,B_GM
-- DOMAIN-SUFFIX,geminiweb-pa.clients.google.com,B_GM
-- DOMAIN-SUFFIX,generativeai.google,B_GM
-- DOMAIN-SUFFIX,labs.google,B_GM
-- DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,B_GM
 - DOMAIN-SUFFIX,mtalk.google.com,DIRECT
 - DOMAIN-SUFFIX,push.apple.com,DIRECT
 - DOMAIN-SUFFIX,api.push.apple.com,DIRECT

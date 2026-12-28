@@ -1,10 +1,10 @@
 # dobro-vpn-variant-03.yaml — Clash/Mihomo config for ONE routing variant, do not edit manually
-# variant 3/15 | elements: 4 | xray rules: 9 -> clash rules: 243
-# nodes in this variant: ★ 🤖 Нейросети 🇫🇮 Финляндия, 🤖 Нейросети 🇫🇷 Франция, 🤖 Нейросети 🇬🇧 Британия, 🤖 Нейросети 🇳🇱 Нидерланды
+# variant 3/15 | elements: 4 | xray rules: 14 -> clash rules: 252
+# nodes in this variant: ★ 🇷🇺 Москва #7 ⚡, 🇷🇺 Москва #1, 🇷🇺 Москва #2, 🇷🇺 Москва #3
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-11-29T22:54:22Z
-# proxies: 16 | groups: 2 | rules: 244 | dns policy: 0
+# updated: 2026-12-28T21:11:10Z
+# proxies: 17 | groups: 2 | rules: 253 | dns policy: 0
 
 port: 7890
 socks-port: 7891
@@ -25,62 +25,76 @@ dns:
     - 8.8.4.4
 
 proxies:
-- name: "🤖 Нейросети 🇬🇧 Британия"
+- name: "🇷🇺 Москва #1"
   type: vless
-  server: 170.168.27.9
+  server: 146.19.128.149
+  port: 8790
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: static-88634a.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 5PPcTPw3OOm7wP3I-7O2O7aSGHe163PV6COcyYXf3FU
+    short-id: 4dfcb21821260224
+- name: "🇷🇺 Москва #2"
+  type: vless
+  server: 138.124.14.106
   port: 8443
   uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
   udp: true
   network: tcp
   tls: true
-  servername: edge-46b64e.dobry.monster
+  servername: cache-fa651e.dobry.monster
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: ItEAtyB5d6FqBDHheffz1uIVzSmqDxGJw9c5iqunKh4
-    short-id: 7e572921494d6745
-- name: "★ 🤖 Нейросети 🇫🇮 Финляндия"
+    public-key: SYLA1eod5D85EgvorReQFTCgI8cMKk7uZcHa016mPSo
+    short-id: 555285dc0e8a2f3e
+- name: "🇷🇺 Москва #3"
   type: vless
-  server: 191.217.252.164
-  port: 443
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: mx-fip1.vless.site
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: voOZAVZUOnja8sGdgOx3w_N9rVSP0D1F2Hqv2M3OQ38
-    short-id: 5aa7f7a3d12111b9
-- name: "🤖 Нейросети 🇳🇱 Нидерланды"
-  type: vless
-  server: cache-d8a529.dobry.monster
+  server: 178.236.240.147
   port: 8443
   uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
   udp: true
   network: tcp
   tls: true
-  servername: cache-d8a529.dobry.monster
+  servername: gw-90cb49.dobry.monster
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: icMT3HmBcUeGk8qZEDYy8yUaEx9kyb33RvubUzZHe24
-    short-id: 41dad7aecb8f7a96
-- name: "🤖 Нейросети 🇫🇷 Франция"
+    public-key: FBKfr35R4bldR4cS4gptL4zaROwrZLs-08SBWFKX7gI
+    short-id: c46aef2de22ca26b
+- name: "★ 🇷🇺 Москва #7 ⚡"
   type: vless
-  server: static-147efd.dobry.monster
+  server: 45.15.186.0
   port: 8443
   uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
   udp: true
   network: tcp
   tls: true
-  servername: static-147efd.dobry.monster
+  servername: r-060992.dobry.monster
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: cD5o2nmPHb4HeIDQRMKEys6jQFlG8mWtqYwfkBnrRXY
-    short-id: 73b702c0aefdb2f3
+    public-key: CZ9vnvjtrSeUtFUAC6a-KrXe06NBO-nCzPPD7Sd2oT4
+    short-id: cbf11723b181145f
+- name: "uni-pl2"
+  type: vless
+  server: 45.142.212.5
+  port: 8443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: r-b5f92d.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fprAi0x1a-xmlUlI79aOLLEmiKnGJhk3sqcgfZ0YbAA
+    short-id: 877cf2b4b108f847
 - name: "🌎 Универсальный №1"
   type: ss
   server: max.ru
@@ -174,10 +188,11 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - "🤖 Нейросети 🇬🇧 Британия"
-  - "★ 🤖 Нейросети 🇫🇮 Финляндия"
-  - "🤖 Нейросети 🇳🇱 Нидерланды"
-  - "🤖 Нейросети 🇫🇷 Франция"
+  - "🇷🇺 Москва #1"
+  - "uni-pl2"
+  - "🇷🇺 Москва #2"
+  - "🇷🇺 Москва #3"
+  - "★ 🇷🇺 Москва #7 ⚡"
 - name: "SELECT"
   type: select
   proxies:
@@ -185,6 +200,11 @@ proxy-groups:
   - "DIRECT"
 
 rules:
+- DOMAIN,entry-check.dobry.monster,SELECT
+- DOMAIN,entry-check.vless.monster,SELECT
+- DOMAIN,cp.cloudflare.com,SELECT
+- DOMAIN,connectivitycheck.gstatic.com,SELECT
+- DOMAIN,connectivitycheck.android.com,SELECT
 - DOMAIN-SUFFIX,azmov.ru,SELECT
 - DOMAIN-SUFFIX,azmov.site,SELECT
 - IP-CIDR,::/0,REJECT,no-resolve
@@ -203,6 +223,10 @@ rules:
 - IP-CIDR,17.188.128.0/18,DIRECT,no-resolve
 - IP-CIDR,17.188.20.0/23,DIRECT,no-resolve
 - IP-CIDR,17.0.0.0/8,DIRECT,no-resolve
+- DOMAIN-REGEX,"^(.+\\.)?matchtv\\.ru$",SELECT
+- DOMAIN-REGEX,"^(.+\\.)?mediavitrina\\.ru$",SELECT
+- DOMAIN-REGEX,"^(.+\\.)?cdnvideo\\.ru$",SELECT
+- DOMAIN-SUFFIX,matchtv.ru,SELECT
 - DOMAIN-SUFFIX,ru,DIRECT
 - DOMAIN-SUFFIX,su,DIRECT
 - DOMAIN-SUFFIX,by,DIRECT

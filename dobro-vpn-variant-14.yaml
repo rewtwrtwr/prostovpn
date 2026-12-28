@@ -1,10 +1,10 @@
 # dobro-vpn-variant-14.yaml — Clash/Mihomo config for ONE routing variant, do not edit manually
-# variant 14/15 | elements: 1 | xray rules: 9 -> clash rules: 181
+# variant 14/15 | elements: 1 | xray rules: 16 -> clash rules: 249
 # nodes in this variant: 🇵🇱 Польша [АВТОВЫБОР ⭐]
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-11-29T22:54:22Z
-# proxies: 23 | groups: 3 | rules: 182 | dns policy: 0
+# updated: 2026-12-28T21:11:10Z
+# proxies: 22 | groups: 3 | rules: 250 | dns policy: 0
 
 port: 7890
 socks-port: 7891
@@ -25,7 +25,7 @@ dns:
     - 8.8.4.4
 
 proxies:
-- name: "🇵🇱 Польша #21 ⚡"
+- name: "🇪🇺 Европа [АВТОВЫБОР ⭐]"
   type: vless
   server: cdn-pl.pixlora.org
   port: 58383
@@ -39,63 +39,21 @@ proxies:
   reality-opts:
     public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
     short-id: dcb80b2936e64257
-- name: "🇵🇱 Польша #15 ⚡"
+- name: "🇨🇦 Канада #2"
   type: vless
-  server: 185.16.39.146
-  port: 443
+  server: 179.255.184.27
+  port: 8443
   uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
   udp: true
   network: tcp
   tls: true
-  servername: app.velunio.pl
+  servername: node-280d5d.dobry.monster
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: NsML9c2UwC-Xz4mndUdg43U-tlmzMkFN5hvsEi3Tbk0
-    short-id: d7acd5d92a2ad340
-- name: "🇵🇱 Польша #1 ⚡"
-  type: vless
-  server: 144.31.171.184
-  port: 8790
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: r-543755.dobry.monster
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 7CoUJmcf0p9g3zBA51YqBVHz5rCHiwAKEBDkhHlEhlY
-    short-id: c3e05cb047b55d62
-- name: "🇵🇱 Польша #16 ⚡"
-  type: vless
-  server: 31.59.190.166
-  port: 55226
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: api.velunio.pl
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: aaFRZz51wMMDvyU7MYbcLpVhpLr8f_dunpPq-CgjDnA
-    short-id: cb4adccf88e6e40f
-- name: "🇵🇱 Польша #17"
-  type: vless
-  server: 31.59.190.167
-  port: 43786
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
-  udp: true
-  network: tcp
-  tls: true
-  servername: static.velunio.pl
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: VtXHC4U9Zn0HG8iapP__tE3Y_LuXiVEiFv-J-7SYZ30
-    short-id: 04b1b73ba147d939
-- name: "🇵🇱 Польша #18 ⚡"
+    public-key: euxdU384x5_UddyM6UE4RpVRsl9Z2xFhQ-mE1ydzhnQ
+    short-id: cc838404c247aa9a
+- name: "🇵🇱 Польша #18"
   type: vless
   server: 130.78.31.150
   port: 49672
@@ -109,20 +67,20 @@ proxies:
   reality-opts:
     public-key: JC9E9xTViNmlsMtF_u4CJyCXbzxwyAkECgSEq-n4Eg0
     short-id: c4dfb48f4488682a
-- name: "★ 🇵🇱 Польша #19 ⚡"
+- name: "🇵🇱 Польша #22 ⚡"
   type: vless
-  server: 92.62.251.224
-  port: 58560
-  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  server: media-pl.pixlora.org
+  port: 443
+  uuid: a9ea61db-efad-0004-8ce8-4ebe138ca496
   udp: true
   network: tcp
   tls: true
-  servername: assets.velunio.pl
+  servername: media-pl.pixlora.org
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: igkzGYzFKrgRIIiw66EugpUV2VB9nsFeuF2KS_vB1Bs
-    short-id: 94273a04b20438ea
+    public-key: Ik_BsI-m3EJm81zKhx908Mumnjb3kWAleQMBM1fEqUI
+    short-id: bcb391c3b1048e51
 - name: "★ 🇵🇱 Польша #8"
   type: vless
   server: 201.58.139.98
@@ -179,6 +137,34 @@ proxies:
   reality-opts:
     public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
     short-id: dcb80b2936e64257
+- name: "★ 🇵🇱 Польша #23 ⚡"
+  type: vless
+  server: ingest-waw.lapsegrid.com
+  port: 52443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: ingest-waw.lapsegrid.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
+    short-id: 5dd3d27dd57958b2
+- name: "uni-pl2"
+  type: vless
+  server: 45.142.212.5
+  port: 8443
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: r-b5f92d.dobry.monster
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fprAi0x1a-xmlUlI79aOLLEmiKnGJhk3sqcgfZ0YbAA
+    short-id: 877cf2b4b108f847
 - name: "🌎 Универсальный №1"
   type: ss
   server: max.ru
@@ -272,17 +258,16 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - "🇵🇱 Польша #21 ⚡"
-  - "🇵🇱 Польша #15 ⚡"
-  - "🇵🇱 Польша #1 ⚡"
-  - "🇵🇱 Польша #16 ⚡"
-  - "🇵🇱 Польша #17"
-  - "🇵🇱 Польша #18 ⚡"
-  - "★ 🇵🇱 Польша #19 ⚡"
+  - "🇪🇺 Европа [АВТОВЫБОР ⭐]"
+  - "🇵🇱 Польша #18"
+  - "🇵🇱 Польша #22 ⚡"
   - "★ 🇵🇱 Польша #8"
   - "★ 🇵🇱 Польша #9 ⚡"
   - "★ 🇵🇱 Польша #10"
   - "★ 🇵🇱 Польша #20 ⚡"
+  - "★ 🇵🇱 Польша #23 ⚡"
+  - "uni-pl2"
+  - "🇨🇦 Канада #2"
 - name: "SELECT"
   type: select
   proxies:
@@ -295,19 +280,23 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - "🇵🇱 Польша #21 ⚡"
-  - "🇵🇱 Польша #15 ⚡"
-  - "🇵🇱 Польша #1 ⚡"
-  - "🇵🇱 Польша #16 ⚡"
-  - "🇵🇱 Польша #17"
-  - "🇵🇱 Польша #18 ⚡"
-  - "★ 🇵🇱 Польша #19 ⚡"
+  - "🇪🇺 Европа [АВТОВЫБОР ⭐]"
+  - "🇵🇱 Польша #18"
+  - "🇵🇱 Польша #22 ⚡"
   - "★ 🇵🇱 Польша #8"
   - "★ 🇵🇱 Польша #9 ⚡"
   - "★ 🇵🇱 Польша #10"
   - "★ 🇵🇱 Польша #20 ⚡"
+  - "★ 🇵🇱 Польша #23 ⚡"
+  - "uni-pl2"
+  - "🇨🇦 Канада #2"
 
 rules:
+- DOMAIN,entry-check.dobry.monster,SELECT
+- DOMAIN,entry-check.vless.monster,SELECT
+- DOMAIN,cp.cloudflare.com,SELECT
+- DOMAIN,connectivitycheck.gstatic.com,SELECT
+- DOMAIN,connectivitycheck.android.com,SELECT
 - DOMAIN-SUFFIX,azmov.ru,SELECT
 - DOMAIN-SUFFIX,azmov.site,SELECT
 - IP-CIDR,::/0,REJECT,no-resolve
@@ -489,4 +478,67 @@ rules:
 - DOMAIN-SUFFIX,yastat.net,DIRECT
 - DOMAIN-SUFFIX,yclients.com,DIRECT
 - GEOIP,RU,DIRECT,no-resolve
+- DOMAIN-SUFFIX,gemini.google.com,SELECT
+- DOMAIN-SUFFIX,gemini.google,SELECT
+- DOMAIN-SUFFIX,bard.google.com,SELECT
+- DOMAIN-SUFFIX,gemini.gstatic.com,SELECT
+- DOMAIN-SUFFIX,gemini.googleapis.com,SELECT
+- DOMAIN-SUFFIX,geminiweb-pa.clients.google.com,SELECT
+- DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,SELECT
+- DOMAIN-SUFFIX,geminiweb-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,appsgenaiserver-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,appsgenaiserver-pa.clients.google.com,SELECT
+- DOMAIN-SUFFIX,appsgenaiserver-pa.clients6.google.com,SELECT
+- DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,geller-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,generativelanguage.googleapis.com,SELECT
+- DOMAIN-SUFFIX,generativeai.google,SELECT
+- DOMAIN-SUFFIX,gemini.google.com,SELECT
+- DOMAIN-SUFFIX,gemini.google,SELECT
+- DOMAIN-SUFFIX,bard.google.com,SELECT
+- DOMAIN-SUFFIX,gemini.gstatic.com,SELECT
+- DOMAIN-SUFFIX,gemini.googleapis.com,SELECT
+- DOMAIN-SUFFIX,geminiweb-pa.clients.google.com,SELECT
+- DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,SELECT
+- DOMAIN-SUFFIX,geminiweb-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,appsgenaiserver-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,appsgenaiserver-pa.clients.google.com,SELECT
+- DOMAIN-SUFFIX,appsgenaiserver-pa.clients6.google.com,SELECT
+- DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,geller-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,generativelanguage.googleapis.com,SELECT
+- DOMAIN-SUFFIX,generativeai.google,SELECT
+- DOMAIN-SUFFIX,antigravity.google,SELECT
+- DOMAIN-SUFFIX,antigravity.google.com,SELECT
+- DOMAIN-SUFFIX,antigravity-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,antigravity.googleapis.com,SELECT
+- DOMAIN-SUFFIX,antigravity-unleash.goog,SELECT
+- DOMAIN-SUFFIX,cloudcode-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com,SELECT
+- DOMAIN-SUFFIX,daily-cloudcode-pa.sandbox.googleapis.com,SELECT
+- DOMAIN-SUFFIX,autopush-cloudcode-pa.sandbox.googleapis.com,SELECT
+- DOMAIN-SUFFIX,aicode.googleapis.com,SELECT
+- DOMAIN-SUFFIX,cloudaicompanion.googleapis.com,SELECT
+- DOMAIN-SUFFIX,geminicodeassist.googleapis.com,SELECT
+- DOMAIN-SUFFIX,businessaicode.googleapis.com,SELECT
+- DOMAIN-SUFFIX,businessaicode.us.rep.googleapis.com,SELECT
+- DOMAIN-SUFFIX,businessaicode.eu.rep.googleapis.com,SELECT
+- DOMAIN-SUFFIX,businessaicode.mtls.googleapis.com,SELECT
+- DOMAIN-SUFFIX,aiplatform.googleapis.com,SELECT
+- DOMAIN-SUFFIX,aiplatform.us.rep.googleapis.com,SELECT
+- DOMAIN-SUFFIX,aiplatform.eu.rep.googleapis.com,SELECT
+- DOMAIN-SUFFIX,aiplatform.mtls.googleapis.com,SELECT
+- DOMAIN-SUFFIX,discoveryengine.googleapis.com,SELECT
+- DOMAIN-SUFFIX,us-discoveryengine.googleapis.com,SELECT
+- DOMAIN-SUFFIX,eu-discoveryengine.googleapis.com,SELECT
+- DOMAIN-SUFFIX,discoveryengine.mtls.googleapis.com,SELECT
+- DOMAIN-SUFFIX,us-discoveryengine.mtls.googleapis.com,SELECT
+- DOMAIN-SUFFIX,eu-discoveryengine.mtls.googleapis.com,SELECT
+- DOMAIN-SUFFIX,aistudio.google.com,SELECT
+- DOMAIN-SUFFIX,ai.studio,SELECT
+- DOMAIN-SUFFIX,ai.google.dev,SELECT
+- DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,SELECT
+- DOMAIN-SUFFIX,makersuite.google.com,SELECT
 - MATCH,SELECT
