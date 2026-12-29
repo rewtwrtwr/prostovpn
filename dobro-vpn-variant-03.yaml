@@ -1,9 +1,9 @@
 # dobro-vpn-variant-03.yaml — Clash/Mihomo config for ONE routing variant, do not edit manually
 # variant 3/15 | elements: 4 | xray rules: 14 -> clash rules: 252
-# nodes in this variant: ★ 🇷🇺 Москва #7 ⚡, 🇷🇺 Москва #1, 🇷🇺 Москва #2 ⚡, 🇷🇺 Москва #3
+# nodes in this variant: ★ 🇷🇺 Москва #7 ⚡, 🇷🇺 Москва #1, 🇷🇺 Москва #2 ⚡, 🇷🇺 Москва #3 ⚡
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-12-28T22:22:23Z
+# updated: 2026-12-29T04:25:25Z
 # proxies: 17 | groups: 2 | rules: 253 | dns policy: 0
 
 port: 7890
@@ -53,7 +53,7 @@ proxies:
   reality-opts:
     public-key: SYLA1eod5D85EgvorReQFTCgI8cMKk7uZcHa016mPSo
     short-id: 555285dc0e8a2f3e
-- name: "🇷🇺 Москва #3"
+- name: "🇷🇺 Москва #3 ⚡"
   type: vless
   server: 178.236.240.147
   port: 8443
@@ -191,7 +191,7 @@ proxy-groups:
   - "🇷🇺 Москва #1"
   - "uni-pl2"
   - "🇷🇺 Москва #2 ⚡"
-  - "🇷🇺 Москва #3"
+  - "🇷🇺 Москва #3 ⚡"
   - "★ 🇷🇺 Москва #7 ⚡"
 - name: "SELECT"
   type: select

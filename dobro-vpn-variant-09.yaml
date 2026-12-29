@@ -3,8 +3,8 @@
 # nodes in this variant: 🚀 Если отключает 5-15 мин
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-12-28T22:22:23Z
-# proxies: 44 | groups: 3 | rules: 257 | dns policy: 0
+# updated: 2026-12-29T04:25:25Z
+# proxies: 45 | groups: 3 | rules: 257 | dns policy: 0
 
 port: 7890
 socks-port: 7891
@@ -368,6 +368,21 @@ proxies:
     short-id: 4b00e532b27cf89d
   grpc-opts:
     grpc-service-name: "iosgrpc"
+- name: "n1-ee11"
+  type: vless
+  server: 217.60.182.113
+  port: 53712
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: grpc
+  tls: true
+  servername: tll8.velravio.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: UN9I__3jkdFtbc6vAMHIFxpG3w1VK30IoWCmgAwSbEk
+    short-id: f94dd3bb14359760
+  grpc-opts:
+    grpc-service-name: "iosgrpc"
 - name: "n1-de16"
   type: vless
   server: 217.60.179.138
@@ -617,6 +632,7 @@ proxy-groups:
   - "n1-nl16"
   - "n1-nl20"
   - "n1-nl15"
+  - "n1-ee11"
   - "n1-de16"
   - "n1-pl13"
   - "n1-nl17"
@@ -661,6 +677,7 @@ proxy-groups:
   - "n1-nl16"
   - "n1-nl20"
   - "n1-nl15"
+  - "n1-ee11"
   - "n1-de16"
   - "n1-pl13"
   - "n1-nl17"

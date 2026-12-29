@@ -1,10 +1,10 @@
 # dobro-vpn-variant-01.yaml — Clash/Mihomo config for ONE routing variant, do not edit manually
-# variant 1/15 | elements: 113 | xray rules: 13 -> clash rules: 275
+# variant 1/15 | elements: 114 | xray rules: 13 -> clash rules: 275
 # nodes in this variant: ★ 🇦🇪 ОАЭ #3 ⚡, ★ 🇦🇪 ОАЭ ⚡, ★ 🇦🇷 Аргентина #3 ⚡, ★ 🇦🇷 Аргентина ⚡, ★ 🇦🇺 Австралия #3 ⚡, ★ 🇦🇺 Австралия ⚡, ★ 🇧🇷 Бразилия #3 ⚡, ★ 🇧🇷 Бразилия ⚡ ...
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-12-28T22:22:23Z
-# proxies: 126 | groups: 2 | rules: 276 | dns policy: 7
+# updated: 2026-12-29T04:25:25Z
+# proxies: 127 | groups: 2 | rules: 276 | dns policy: 7
 
 port: 7890
 socks-port: 7891
@@ -1258,6 +1258,20 @@ proxies:
   reality-opts:
     public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
     short-id: 5dd3d27dd57958b2
+- name: "🇪🇪 Эстония #15 ⚡"
+  type: vless
+  server: 217.60.182.113
+  port: 45972
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: tll8.velravio.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: UN9I__3jkdFtbc6vAMHIFxpG3w1VK30IoWCmgAwSbEk
+    short-id: f94dd3bb14359760
 - name: "🇪🇪 Эстония #18 ⚡"
   type: vless
   server: media-ee.pixlora.org
@@ -1342,7 +1356,7 @@ proxies:
   reality-opts:
     public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
     short-id: 5dd3d27dd57958b2
-- name: "🇩🇪 Германия #19"
+- name: "🇩🇪 Германия #19 ⚡"
   type: vless
   server: 201.8.89.126
   port: 41926
@@ -1510,7 +1524,7 @@ proxies:
   reality-opts:
     public-key: 5H7GYN6pH1liljAdy0UI9ZvjTWbCqjq-nPS_llGRiDg
     short-id: bfd6bd609aa8d333
-- name: "🇳🇱 Нидерланды #19"
+- name: "🇳🇱 Нидерланды #19 ⚡"
   type: vless
   server: 2.27.106.87
   port: 52940
@@ -1538,7 +1552,7 @@ proxies:
   reality-opts:
     public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
     short-id: dcb80b2936e64257
-- name: "🇳🇱 Нидерланды #20"
+- name: "🇳🇱 Нидерланды #20 ⚡"
   type: vless
   server: 2.27.106.85
   port: 57098
@@ -1817,13 +1831,14 @@ proxy-groups:
   - "🇵🇱 Польша #22 ⚡"
   - "★ 🇵🇱 Польша #20 ⚡"
   - "★ 🇵🇱 Польша #23 ⚡"
+  - "🇪🇪 Эстония #15 ⚡"
   - "🇪🇪 Эстония #18 ⚡"
   - "★ 🇪🇪 Эстония #16 ⚡"
   - "★ 🇪🇪 Эстония #19 ⚡"
   - "🇩🇪 Германия #32 ⚡"
   - "🇩🇪 Германия #33 ⚡"
   - "🇩🇪 Германия #30 ⚡"
-  - "🇩🇪 Германия #19"
+  - "🇩🇪 Германия #19 ⚡"
   - "🇩🇪 Германия #22 ⚡"
   - "🇩🇪 Германия #34 ⚡"
   - "★ 🇩🇪 Германия #29 ⚡"
@@ -1835,9 +1850,9 @@ proxy-groups:
   - "★ 🇳🇱 Нидерланды #27 ⚡"
   - "🇳🇱 Нидерланды #21"
   - "🇳🇱 Нидерланды #22 ⚡"
-  - "🇳🇱 Нидерланды #19"
+  - "🇳🇱 Нидерланды #19 ⚡"
   - "★ 🇳🇱 Нидерланды #25 ⚡"
-  - "🇳🇱 Нидерланды #20"
+  - "🇳🇱 Нидерланды #20 ⚡"
   - "🇳🇱 Нидерланды #28 ⚡"
   - "★ 🇳🇱 Нидерланды #29 ⚡"
   - "★ 🇬🇧 Британия #6 ⚡"

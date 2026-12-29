@@ -3,8 +3,8 @@
 # nodes in this variant: 🌎 Универсальный №3
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-12-28T22:22:23Z
-# proxies: 51 | groups: 4 | rules: 264 | dns policy: 0
+# updated: 2026-12-29T04:25:25Z
+# proxies: 52 | groups: 4 | rules: 264 | dns policy: 0
 
 port: 7890
 socks-port: 7891
@@ -137,7 +137,7 @@ proxies:
   reality-opts:
     public-key: 3NmsXxf03npKbVSqiH-hn6KyUHxGq428jNmz2avOwyY
     short-id: 35fa3a44d63661b0
-- name: "★ 🇵🇱 Польша #10"
+- name: "★ 🇵🇱 Польша #10 ⚡"
   type: vless
   server: 31.76.22.87
   port: 8443
@@ -207,6 +207,20 @@ proxies:
   reality-opts:
     public-key: YSI5sIzEOZ0VQMKsqTsTvXg5ACdiIXHQF7_YuYejk10
     short-id: 7e8c81f66e34c9ed
+- name: "🇪🇪 Эстония #15 ⚡"
+  type: vless
+  server: 217.60.182.113
+  port: 45972
+  uuid: a9ea61db-efad-48cd-8ce8-4ebe138ca496
+  udp: true
+  network: tcp
+  tls: true
+  servername: tll8.velravio.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: UN9I__3jkdFtbc6vAMHIFxpG3w1VK30IoWCmgAwSbEk
+    short-id: f94dd3bb14359760
 - name: "🇩🇪 Германия #33 ⚡"
   type: vless
   server: 31.76.111.104
@@ -235,7 +249,7 @@ proxies:
   reality-opts:
     public-key: aIAZbx7okN1_cYdro5Un_DP6o7rAGyzF8Pm2kgaC2BI
     short-id: 5dd3d27dd57958b2
-- name: "🇩🇪 Германия #19"
+- name: "🇩🇪 Германия #19 ⚡"
   type: vless
   server: 201.8.89.126
   port: 41926
@@ -375,7 +389,7 @@ proxies:
   reality-opts:
     public-key: 5H7GYN6pH1liljAdy0UI9ZvjTWbCqjq-nPS_llGRiDg
     short-id: bfd6bd609aa8d333
-- name: "🇳🇱 Нидерланды #19"
+- name: "🇳🇱 Нидерланды #19 ⚡"
   type: vless
   server: 2.27.106.87
   port: 52940
@@ -417,7 +431,7 @@ proxies:
   reality-opts:
     public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
     short-id: dcb80b2936e64257
-- name: "🇳🇱 Нидерланды #20"
+- name: "🇳🇱 Нидерланды #20 ⚡"
   type: vless
   server: 2.27.106.85
   port: 57098
@@ -691,20 +705,21 @@ proxy-groups:
   - "★ 🇳🇱 Нидерланды #9"
   - "★ 🇵🇱 Польша #8"
   - "★ 🇵🇱 Польша #9 ⚡"
-  - "★ 🇵🇱 Польша #10"
+  - "★ 🇵🇱 Польша #10 ⚡"
   - "🇫🇮 Финляндия #14 ⚡"
   - "🇪🇪 Эстония #14"
   - "🇫🇮 Финляндия #9 ⚡"
   - "🇫🇮 Финляндия #10 ⚡"
   - "uni-pl10"
-  - "🇳🇱 Нидерланды #19"
-  - "🇳🇱 Нидерланды #20"
+  - "🇳🇱 Нидерланды #19 ⚡"
+  - "🇳🇱 Нидерланды #20 ⚡"
   - "🇳🇱 Нидерланды #21"
   - "🇳🇱 Нидерланды #22"
-  - "🇩🇪 Германия #19"
+  - "🇩🇪 Германия #19 ⚡"
   - "🇩🇪 Германия #20"
   - "🇫🇷 Франция #9"
   - "🇫🇷 Франция #10 ⚡"
+  - "🇪🇪 Эстония #15 ⚡"
   - "🇩🇪 Германия #22 ⚡"
   - "🇵🇱 Польша #18"
   - "🇳🇱 Нидерланды #22 ⚡"
