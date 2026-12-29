@@ -3,7 +3,7 @@
 # nodes in this variant: 🇳🇱 Нидерланды [АВТОВЫБОР ⭐]
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-12-29T04:25:25Z
+# updated: 2026-12-29T06:59:13Z
 # proxies: 25 | groups: 3 | rules: 250 | dns policy: 0
 
 port: 7890
@@ -95,7 +95,7 @@ proxies:
   reality-opts:
     public-key: 5H7GYN6pH1liljAdy0UI9ZvjTWbCqjq-nPS_llGRiDg
     short-id: bfd6bd609aa8d333
-- name: "🇳🇱 Нидерланды #19 ⚡"
+- name: "🇳🇱 Нидерланды #19"
   type: vless
   server: 2.27.106.87
   port: 52940
@@ -137,7 +137,7 @@ proxies:
   reality-opts:
     public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
     short-id: dcb80b2936e64257
-- name: "🇳🇱 Нидерланды #20 ⚡"
+- name: "🇳🇱 Нидерланды #20"
   type: vless
   server: 2.27.106.85
   port: 57098
@@ -304,10 +304,10 @@ proxy-groups:
   - "★ 🇳🇱 Нидерланды #27 ⚡"
   - "🇳🇱 Нидерланды #21"
   - "🇳🇱 Нидерланды #22 ⚡"
-  - "🇳🇱 Нидерланды #19 ⚡"
+  - "🇳🇱 Нидерланды #19"
   - "★ 🇳🇱 Нидерланды #9"
   - "★ 🇳🇱 Нидерланды #25 ⚡"
-  - "🇳🇱 Нидерланды #20 ⚡"
+  - "🇳🇱 Нидерланды #20"
   - "🇳🇱 Нидерланды #28 ⚡"
   - "★ 🇳🇱 Нидерланды #29 ⚡"
   - "🇳🇱 Нидерланды #22"
@@ -329,10 +329,10 @@ proxy-groups:
   - "★ 🇳🇱 Нидерланды #27 ⚡"
   - "🇳🇱 Нидерланды #21"
   - "🇳🇱 Нидерланды #22 ⚡"
-  - "🇳🇱 Нидерланды #19 ⚡"
+  - "🇳🇱 Нидерланды #19"
   - "★ 🇳🇱 Нидерланды #9"
   - "★ 🇳🇱 Нидерланды #25 ⚡"
-  - "🇳🇱 Нидерланды #20 ⚡"
+  - "🇳🇱 Нидерланды #20"
   - "🇳🇱 Нидерланды #28 ⚡"
   - "★ 🇳🇱 Нидерланды #29 ⚡"
   - "🇳🇱 Нидерланды #22"

@@ -3,7 +3,7 @@
 # nodes in this variant: 🌎 Универсальный №4
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-12-29T04:25:25Z
+# updated: 2026-12-29T06:59:13Z
 # proxies: 85 | groups: 4 | rules: 264 | dns policy: 0
 
 port: 7890
@@ -81,7 +81,7 @@ proxies:
   reality-opts:
     public-key: SkyzgjIEbc31CI8T9YW4K0h2YXbVi0uSdWRAPDs9qV8
     short-id: fe169e993e6a9c98
-- name: "🇫🇷 Франция #10 ⚡"
+- name: "🇫🇷 Франция #10"
   type: vless
   server: 194.122.84.74
   port: 54303
@@ -137,7 +137,7 @@ proxies:
   reality-opts:
     public-key: 3NmsXxf03npKbVSqiH-hn6KyUHxGq428jNmz2avOwyY
     short-id: 35fa3a44d63661b0
-- name: "★ 🇵🇱 Польша #10 ⚡"
+- name: "★ 🇵🇱 Польша #10"
   type: vless
   server: 31.76.22.87
   port: 8443
@@ -263,7 +263,7 @@ proxies:
   reality-opts:
     public-key: RewhgyZ8FC3ofWv_YEomM3XUhsl3AfMxsmrpY2DA6C4
     short-id: 65ad5e07040c5f9b
-- name: "🇩🇪 Германия #22 ⚡"
+- name: "🇩🇪 Германия #22"
   type: vless
   server: 217.60.179.138
   port: 54334
@@ -389,7 +389,7 @@ proxies:
   reality-opts:
     public-key: 5H7GYN6pH1liljAdy0UI9ZvjTWbCqjq-nPS_llGRiDg
     short-id: bfd6bd609aa8d333
-- name: "🇳🇱 Нидерланды #19 ⚡"
+- name: "🇳🇱 Нидерланды #19"
   type: vless
   server: 2.27.106.87
   port: 52940
@@ -431,7 +431,7 @@ proxies:
   reality-opts:
     public-key: qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ
     short-id: dcb80b2936e64257
-- name: "🇳🇱 Нидерланды #20 ⚡"
+- name: "🇳🇱 Нидерланды #20"
   type: vless
   server: 2.27.106.85
   port: 57098
@@ -1233,22 +1233,22 @@ proxy-groups:
   - "★ 🇳🇱 Нидерланды #9"
   - "★ 🇵🇱 Польша #8"
   - "★ 🇵🇱 Польша #9 ⚡"
-  - "★ 🇵🇱 Польша #10 ⚡"
+  - "★ 🇵🇱 Польша #10"
   - "🇫🇮 Финляндия #14 ⚡"
   - "🇪🇪 Эстония #14"
   - "🇫🇮 Финляндия #9 ⚡"
   - "🇫🇮 Финляндия #10 ⚡"
   - "uni-pl10"
-  - "🇳🇱 Нидерланды #19 ⚡"
-  - "🇳🇱 Нидерланды #20 ⚡"
+  - "🇳🇱 Нидерланды #19"
+  - "🇳🇱 Нидерланды #20"
   - "🇳🇱 Нидерланды #21"
   - "🇳🇱 Нидерланды #22"
   - "🇩🇪 Германия #19 ⚡"
   - "🇩🇪 Германия #20"
   - "🇫🇷 Франция #9"
-  - "🇫🇷 Франция #10 ⚡"
+  - "🇫🇷 Франция #10"
   - "🇪🇪 Эстония #15 ⚡"
-  - "🇩🇪 Германия #22 ⚡"
+  - "🇩🇪 Германия #22"
   - "🇵🇱 Польша #18"
   - "🇳🇱 Нидерланды #22 ⚡"
   - "★ 🇬🇧 Британия #6 ⚡"

@@ -1,9 +1,9 @@
 # dobro-vpn-variant-04.yaml — Clash/Mihomo config for ONE routing variant, do not edit manually
 # variant 4/15 | elements: 2 | xray rules: 14 -> clash rules: 250
-# nodes in this variant: ★ 🇳🇱 Нидерланды #9, ★ 🇵🇱 Польша #10 ⚡
+# nodes in this variant: ★ 🇳🇱 Нидерланды #9, ★ 🇵🇱 Польша #10
 # Routing + DNS preserved exactly as the panel configured them for these nodes.
 # Import as a Clash/Mihomo profile in Karing or Clash Verge Rev.
-# updated: 2026-12-29T04:25:25Z
+# updated: 2026-12-29T06:59:13Z
 # proxies: 17 | groups: 2 | rules: 251 | dns policy: 0
 
 port: 7890
@@ -39,7 +39,7 @@ proxies:
   reality-opts:
     public-key: 3NmsXxf03npKbVSqiH-hn6KyUHxGq428jNmz2avOwyY
     short-id: 35fa3a44d63661b0
-- name: "★ 🇵🇱 Польша #10 ⚡"
+- name: "★ 🇵🇱 Польша #10"
   type: vless
   server: 31.76.22.87
   port: 8443
@@ -188,7 +188,7 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - "★ 🇵🇱 Польша #10 ⚡"
+  - "★ 🇵🇱 Польша #10"
   - "uni-pl2"
   - "★ 🇵🇱 Польша #9 ⚡"
   - "★ 🇳🇱 Нидерланды #9"
